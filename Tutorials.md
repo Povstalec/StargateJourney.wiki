@@ -66,7 +66,7 @@
 }
 ```
 * `name` is the common name for the Symbols.
-* `texture` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are less than 39 symbols, they will appear as a checkerboard texture on the Stargate.
+* `texture` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer than 38 symbols, they will appear as a checkerboard texture on the Stargate.
 
 ## Creating Custom Planets
 1. Create a new folder called **planet** in `/data/<namespace>/sgjourney`
