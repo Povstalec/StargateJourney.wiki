@@ -68,9 +68,9 @@
 * `name` is the common name for the Symbols.
 * `texture` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer than 38 symbols, they will appear as a checkerboard texture on the Stargate.
 
-## Creating Custom Planets
-1. Create a new folder called **planet** in `/data/<namespace>/sgjourney`
-2. Create a new .json file with the name of your Planet (e.g. **terra.json**)
+## Creating Custom Solar Systems
+1. Create a new folder called **solar_system** in `/data/<namespace>/sgjourney`
+2. Create a new .json file with the name of your Solar System (e.g. **terra.json**)
 3. The contents of your .json file should look like this:
 ```
 {
@@ -84,10 +84,10 @@
 	]
 }
 ```
-* `name` is the name of the Planet.
+* `name` is the name of the Solar System.
 * `address` is an array of 6 numbers ranging from 1 to 38.
-* `point_of_origin` refers to the Point of Origin of the planet.
-* `dimensions` is a list of dimensions of the planet. These dimensions will share one address.
+* `point_of_origin` refers to the Point of Origin of the Solar System.
+* `dimensions` is a list of Dimensions in the Solar System. These Dimensions will all share one address.
 
 ## Creating Custom Galaxies
 1. Create a new folder called **galaxy** in `/data/<namespace>/sgjourney`
@@ -99,7 +99,7 @@
 	"type": "sgjourney:medium_galaxy",
 	"symbols": "sgjourney:milky_way",
 	"symbol": 11,
-	"planets":
+	"solar_systems":
 	[
 		"sgjourney:terra",
 		"sgjourney:abydos"
@@ -110,4 +110,4 @@
 * `type` currently specifies the size of the Galaxy. Currently there are two: `sgjourney:medium_galaxy` and `sgjourney:dwarf_galaxy`.
 * `symbols` refers to the Symbols used by all the Stargates in the Galaxy.
 * `symbol` is the "prefix" of the Galaxy. If you want to dial from another galaxy, you will have to start with this number. Is a number ranging from 1 to 38.
-* `planets` is a list of Planets you wish to include in the Galaxy.
+* `solar_systems` is a list of Solar Systems you wish to include in the Galaxy.
