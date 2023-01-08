@@ -8,13 +8,13 @@ Galaxy is a new type of object added by Stargate Journey. It does not have a phy
 * Prefix Symbol: `11`
 * Galaxy Size: `Medium Galaxy`
 * Solar Systems:
-> Terra
-> Abydos
-> Chulak
+Terra
+Abydos
+Chulak
 
 ## Pegasus
 * Registry Name: `sgjourney:pegasus`
 * Prefix Symbol: `18`
 * Galaxy Size: `Dwarf Galaxy`
 * Solar Systems:
-> Lantea
+Lantea
