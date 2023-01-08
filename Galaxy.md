@@ -1,4 +1,5 @@
-# Galaxy
+# Basic Info
+Galaxy is a new type of object added by Stargate Journey. It does not have a physical form, but it is used to specify Addresses in the Stargate Network.
 
 # Currently Included Galaxies
 
