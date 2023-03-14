@@ -1,6 +1,6 @@
-Gameplay:
+> Gameplay:
 * [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#manual-dialing)
-Datapacks:
+> Datapacks:
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-points-of-origin-poo)
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-symbols)
 
