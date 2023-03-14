@@ -8,6 +8,12 @@
 
 # Tutorials
 
+## Finding the Stargate
+* If you're playing Creative mode, you can simply use the `/locate structure #sgjourney:has_stargate` command to find the nearest structure which has a Stargate (#sgjourney:stargate_pedestal if you want to finda Stargate Pedestal and #sgjourney:buried_stargate if you want to find a Buried Stargate).
+
+* If you're playing Survival mode, you will need to find a Goa'uld Temple. You must then take the Golden Idol from the Goa'uld Temple and use it to craft an Archeology Table. Place the Archeology Table near a Villager who will become an Archeologist. Trade with the Archeologist Villager until you unlock the final trade, Map to the Ring of Gods. X marks the spot, dig down and find a Buried Stargate.
+
+
 ## Dialing
 To connect your Stargate to another one, you first need to dial your Stargate. There are currently two ways to dial. First one is through the use of a DHD. To dial with a DHD, simply click on the buttons representing the Symbols of an Address in a specific order, then once you've encoded the whole Address, press the big round button in the center. The other way to dial is manually. Only some Stargates can be dialed manually (currently only Milky Way Stargate). You can dial manually with either:
 * Redstone
