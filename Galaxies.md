@@ -1,0 +1,31 @@
+# Galaxies
+In Stargate Journey, Galaxies are collections of Solar Systems in which travel with the use of 7-chevron Addresses is possible. There are currently 2 Galaxies added by Stargate Journey.
+
+# Milky Way
+## Solar Systems
+
+### [Terra](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#terra)
+* Address: -27-25-4-35-10-28-
+
+### [Nether](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#nether)
+* Address: -8-7-6-5-4-3-
+
+### [End](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#end)
+* Address: -1-2-3-4-5-6-
+
+### [Abydos](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#abydos)
+* Address: -26-6-14-31-11-29-
+
+### [Chulak](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#chulak)
+* Address: -8-1-22-14-36-19-
+
+# Pegasus
+## Solar Systems
+
+### [Lantea](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#lantea)
+* Address: -29-5-17-34-6-12-
+
+### [End](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#end)
+* Address: -1-2-3-4-5-6-
+
+
