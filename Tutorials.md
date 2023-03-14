@@ -3,7 +3,7 @@
 > Datapacks:
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-points-of-origin-poo)
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-symbols)
-
+* Please note that the following Tutorial is not up to date with the current version of the mod (0.6.0)
 * [Adding a dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-solar-systems)
 
 # Tutorials
