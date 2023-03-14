@@ -2,7 +2,14 @@
 In Stargate Journey, Galaxies are collections of Solar Systems in which travel with the use of 7-chevron Addresses is possible. There are currently 2 Galaxies added by Stargate Journey.
 
 ## Galaxy Size
-Galaxy Size dictates the Size of the Galaxy and by extension, the maximum number of Symbols in that Galaxy. Currently available sizes are: `Dwarf Galaxy` (36 Symbols) and `Medium Galaxy` (39 Symbols).
+Galaxy Size dictates the Size of the Galaxy and by extension, the maximum number of Symbols in that Galaxy. Currently available sizes are: 
+* `Dwarf Galaxy` 36 Symbols
+* `Medium Galaxy` 39 Symbols
+* `Large Galaxy` 42 Symbols
+* `Giant Galaxy` 45 Symbols
+* `Supergiant Galaxy` 48 Symbols
+***
+
 **Note:** Currently, Galaxy Size is only used to limit the 7-chevron Addresses which can generate inside Galaxies.
 
 ***
