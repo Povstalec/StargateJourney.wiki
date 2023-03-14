@@ -1,3 +1,4 @@
+* [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#manual-dialing)
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-points-of-origin-poo)
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-symbols)
 
@@ -117,7 +118,7 @@
 * `symbol` is the "prefix" of the Galaxy. If you want to dial from another galaxy, you will have to start with this number. Is a number ranging from 1 to 38.
 * `solar_systems` is a list of Solar Systems you wish to include in the Galaxy.
 
-#* Manual Dialing
+## Manual Dialing
 Only some Stargates can be dialed manually (currently only Milky Way Stargate). You can dial manually with either:
 * Redstone
 * Basic Interface + Computer (Must have CC:Tweaked)
