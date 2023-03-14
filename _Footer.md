@@ -2,6 +2,8 @@
 
 # Info
 
+## [Stargates](https://github.com/Povstalec/StargateJourney/wiki/Stargates#stargates)
+
 ## Items
 
 ## Blocks
