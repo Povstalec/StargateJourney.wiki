@@ -111,3 +111,28 @@
 * `symbols` refers to the Symbols used by all the Stargates in the Galaxy.
 * `symbol` is the "prefix" of the Galaxy. If you want to dial from another galaxy, you will have to start with this number. Is a number ranging from 1 to 38.
 * `solar_systems` is a list of Solar Systems you wish to include in the Galaxy.
+
+# Manual Dialing
+Only some Stargates can be dialed manually (currently only Milky Way Stargate)
+## Requirements:
+* Redstone
+* Basic Interface + Computer (Must have CC:Tweaked)
+
+### Dialing with Redstone:
+Depends on the strongest Redstone Signal the Stargate is receiving:
+* Strength 15: Stargate will raise its Chevron and prepare to encode the current Symbol
+* Strength 14 - 8: Stargate will rotate anti-clockwise
+* Strength 7 - 1: Stargate will rotate clockwise
+* Strength 0: Stargate will attempt to lower its chevron and encode the current Symbol
+
+### Dialing with Computers:
+Connect a Basic Interface to the Stargate by placing it to face any of the block that form the Stargate. Connect a Computer to the Basic Interface (the Peripheral is called `basic_interface`). The following commands are at your disposal:
+* `isConnectedToStargate()` returns true if the Basic Interface is connected to a Stargate, otherwise returns false
+* `getStargateEnergy()` returns the energy (in FE) the Stargate has stored
+* `getOpenTime()` returns the number of Ticks the Stargate has been active for, returns 0 if it's inactive
+* `isCurrentSymbol(int symbol)` returns true if the current Symbol is the same as `symbol`
+* `getChevronsEngaged()` returns the number of chevrons that have been engaged
+* `rotateClockwise(int symbol)` rotates the Stargate to the desired `symbol` clockwise (will stop if the Basic Interface is destroyed)
+* `rotateAntiClockwise(int symbol)` rotates the Stargate to the desired `symbol` anti-clockwise (will stop if the Basic Interface is destroyed)
+* `raiseChevron()` raises the chevron, if it can be raised (can't be raised if it's already raised or if the current Symbol has already been encoded)
+* `lowerChevron()` lowers the chevron, if it can be lowered (can't be lowered, it it's not raised)
