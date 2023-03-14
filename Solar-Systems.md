@@ -36,3 +36,10 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Point of Origin: Anubis
 * Symols: Milky Way
 * Extragalactic Address: -1-8-2-22-14-36-19-
+
+## Lantea
+* Galaxy: Pegasus
+* Dimension: sgjourney:lantea
+* Point of Origin: Subido
+* Symols: Pegasus
+* Extragalactic Address: -18-20-1-15-14-7-19-
