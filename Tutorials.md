@@ -45,12 +45,12 @@ Connect a Basic Interface to the Stargate by placing it to face any of the block
 ```
 {
 	"name": "Abydos",
-	"texture": "sgjourney:abydos.png",
+	"texture": "sgjourney:points_of_origin/abydos.png",
 	"generates_randomly": false
 }
 ```
 * `name` is the name of the PoO.
-* `texture` refers to the texture path. By default, the texture path starts in `assets/<namespace>/textures/symbols/points_of_origin`.
+* `texture` refers to the texture path. By default, the texture path starts in `assets/<namespace>/textures/symbols`.
 * `generates_randomly` if set to `true`, any randomly generated Planet has a chance of having this Point of Origin.
 
 ## Creating Custom Symbols
