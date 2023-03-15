@@ -104,7 +104,7 @@ Connect a Basic Interface to the Stargate by placing it to face any of the block
 }
 ```
 * `name` is the common name for the Symbols.
-* `texture` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer than 38 symbols, they will appear as a checkerboard texture on the Stargate.
+* `texture` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate.
 
 ## Creating Custom Solar Systems
 1. Create a new folder called **solar_system** in `/data/<namespace>/sgjourney`
