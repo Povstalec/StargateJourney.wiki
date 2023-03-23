@@ -15,7 +15,8 @@ Galaxy Size dictates the Size of the Galaxy and by extension, the maximum number
 ***
 
 # Milky Way
-Milky Way is the default Galaxy, meaning that if there are Dimensions added by mods and random address generation is enabled, all of the Dimensions will be assigned to a randomly generated Solar System inside the Milky Way Galaxy.
+* [Type: ](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#galaxy-size) `Medium Galaxy`
+* Milky Way is the default Galaxy, meaning that if there are Dimensions added by mods and random address generation is enabled, all of the Dimensions will be assigned to a randomly generated Solar System inside the Milky Way Galaxy.
 ## Solar Systems
 
 ### [Terra](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#terra)
@@ -34,6 +35,7 @@ Milky Way is the default Galaxy, meaning that if there are Dimensions added by m
 * Address: -8-1-22-14-36-19-
 
 # Pegasus
+* [Type: ](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#galaxy-size) `Dwarf Galaxy`
 ## Solar Systems
 
 ### [Lantea](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#lantea)
