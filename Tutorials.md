@@ -3,8 +3,7 @@
 > Datapacks:
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-points-of-origin-poo)
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-symbols)
-* Please note that the following Tutorial is not up to date with the current version of the mod (0.6.0)
-* [Adding a dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-solar-systems)
+* [Adding a dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Tutorials/#adding-a-dimension-to-stargate-network)
 
 # Tutorials
 
@@ -104,16 +103,44 @@ Connect a Basic Interface to the Stargate by placing it to face any of the block
 }
 ```
 * `name` is the common name for the Symbols.
-* `texture` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate.
+* `textures` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate.
 
-## Creating Custom Solar Systems
+## Adding a dimension to Stargate Network
+Stargate Network will automatically add any dimension to a randomly generated Solar System, so there is no need to go out of your way to create a new Solar System for each dimension you wish to play with. However, these dimensions won't have Stargates generated inside them and thus, you will need to bring your own Stargate with you.
+
+### Making Stargate Pedestals generate inside a Dimension
+To make a Stargate Pedestal generate inside your chosen Dimension, you must add ALL of the Biomes that generate in said Dimension to a list of Biomes in which the Stargate Pedestals generate. There are multiple Stargate Pedestal variants and to have them generate, you will need to add one or more of these files inside `/data/sgjourney/tags/worldgen/biome/has_structure/stargate_pedestal`:
+
+* `stargate_pedestal_biomes.json` - The default look of the Stargate Pedestal, made out of stone
+* `stargate_pedestal_badlands_biomes.json` - Stargate Pedestal made out of red sandstone
+* `stargate_pedestal_deep_dark_biomes.json` - Stargate Pedestal made out of deepslate
+* `stargate_pedestal_desert_biomes.json` - Stargate Pedestal made out of sandstone
+* `stargate_pedestal_jungle_biomes.json` - Stargate Pedestal made out of stone with wines hanging on it
+* `stargate_pedestal_mushroom_biomes.json` - Stargate Pedestal made out of mycelium
+* `stargate_pedestal_snow_biomes.json` - Stargate Pedestal made out of stone, snow and ice
+* `stargate_pedestal_chulak_biomes.json` - Stargate Pedestal variation seen on Chulak
+
+The structure inside each of the files should look like this:
+```
+{
+	"replace": false,
+	"values":
+	[
+		"<namespace_1>:name_of_your_biome_1",
+		"<namespace_2>:name_of_your_biome_2"
+	]
+}
+```
+
+### Creating a custom Solar System for your Dimension(s)
 1. Create a new folder called **solar_system** in `/data/<namespace>/sgjourney`
 2. Create a new .json file with the name of your Solar System (e.g. **terra.json**)
 3. The contents of your .json file should look like this:
 ```
 {
 	"name": "Terra",
-	"address": [27, 25, 4, 5, 10, 28],
+	"symbols": "sgjourney:milky_way",
+	"extragalactic_address": [1, 35, 4, 31, 15, 30, 32],
 	"point_of_origin": "sgjourney:terra",
 	"dimensions":
 	[
@@ -123,7 +150,8 @@ Connect a Basic Interface to the Stargate by placing it to face any of the block
 }
 ```
 * `name` is the name of the Solar System.
-* `address` is an array of 6 numbers ranging from 1 to 38.
+* `symbols` refers to the Symbols used by this Solar System.
+* `extragalactic_address` is an array consisting of 7 numbers with the lowest allowed value being 1. It represents the Solar System's 8-chevron Address.
 * `point_of_origin` refers to the Point of Origin of the Solar System.
 * `dimensions` is a list of Dimensions in the Solar System. These Dimensions will all share one address.
 
@@ -135,17 +163,21 @@ Connect a Basic Interface to the Stargate by placing it to face any of the block
 {
 	"name": "Milky Way",
 	"type": "sgjourney:medium_galaxy",
-	"symbols": "sgjourney:milky_way",
-	"symbol": 11,
+	"default_symbols": "sgjourney:milky_way",
 	"solar_systems":
 	[
-		"sgjourney:terra",
-		"sgjourney:abydos"
+		{
+			"solar_system": "sgjourney:terra",
+			"address": [27, 25, 4, 35, 10, 28]
+		},
+		{
+			"solar_system": "sgjourney:abydos",
+			"address": [26, 6, 14, 31, 11, 29]
+		}
 	]
 }
 ```
 * `name` is the name of the Galaxy.
-* `type` currently specifies the size of the Galaxy. Currently there are two: `sgjourney:medium_galaxy` and `sgjourney:dwarf_galaxy`.
-* `symbols` refers to the Symbols used by all the Stargates in the Galaxy.
-* `symbol` is the "prefix" of the Galaxy. If you want to dial from another galaxy, you will have to start with this number. Is a number ranging from 1 to 38.
-* `solar_systems` is a list of Solar Systems you wish to include in the Galaxy.
+* `type` currently specifies the [size of the Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#galaxy-size).
+* `default_symbols` refers to the Symbols which are used by randomly generated Solar Systems inside this galaxy.
+* `solar_systems` is a list of Solar Systems you wish to include in the Galaxy. Each Solar System is created with a pair consisting of `solar_system`, which holds the registry name of the system and `address`, which is an array consisting of 6 numbers, with the lowest allowed value being 1.
