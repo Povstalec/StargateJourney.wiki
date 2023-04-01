@@ -156,7 +156,7 @@ The structure inside each of the files should look like this:
 
 ## Creating Custom Galaxies
 1. Create a new folder called **galaxy** in `/data/<namespace>/sgjourney`
-2. Create a new .json file with the name of your Planet (e.g. **milky_way.json**)
+2. Create a new .json file with the name of your Galaxy (e.g. **milky_way.json**)
 3. The contents of your .json file should look like this:
 ```
 {
