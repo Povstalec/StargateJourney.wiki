@@ -1,6 +1,5 @@
 Interfaces are blocks through which you can send energy to Stargates.
 They also allow the Stargates to be dialed with computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
-Different commands will be available based on the kind of Interface and the block it's connected to.
 
 # Basic Interface
 * Peripheral name: `basic_interface`
@@ -12,6 +11,7 @@ Different commands will be available based on the kind of Interface and the bloc
 * Peripheral name: `advanced_crystal_interface`
 
 # Interface Commands
+Different commands will be available based on the kind of Interface and the block it's connected to.
 
 * `getEnergy()` 
 Returns the energy (in FE) the Interface has stored.
