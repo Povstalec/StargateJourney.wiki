@@ -114,7 +114,7 @@ To make a Stargate Pedestal generate inside your chosen Dimension, you must add 
 * `stargate_pedestal_badlands_biomes.json` - Stargate Pedestal made out of red sandstone
 * `stargate_pedestal_deep_dark_biomes.json` - Stargate Pedestal made out of deepslate
 * `stargate_pedestal_desert_biomes.json` - Stargate Pedestal made out of sandstone
-* `stargate_pedestal_jungle_biomes.json` - Stargate Pedestal made out of stone with wines hanging on it
+* `stargate_pedestal_jungle_biomes.json` - Stargate Pedestal made out of stone with vines hanging on it
 * `stargate_pedestal_mushroom_biomes.json` - Stargate Pedestal made out of mycelium
 * `stargate_pedestal_snow_biomes.json` - Stargate Pedestal made out of stone, snow and ice
 * `stargate_pedestal_chulak_biomes.json` - Stargate Pedestal variation seen on Chulak
