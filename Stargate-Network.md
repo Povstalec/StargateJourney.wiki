@@ -15,6 +15,7 @@ Estabilishing different connections requires energy (currently disabled by defau
 * `Intergalctic connection` is a connection between two Stargates in different Galaxies, or with a Stargate located outside of any Galaxy. Default energy cost of the connection is 100 000 000 000 FE.
 
 # Stellar Update
+TODO
 
 # Versions
 Stargate Network has gone through multiple versions, each with different mechanics.
