@@ -1,7 +1,7 @@
-> Gameplay:
+# Gameplay:
 * [Finding the Stargate](https://github.com/Povstalec/StargateJourney/wiki/Tutorials/finding-the-stargate)
 * [Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#dialing)
-> Datapacks:
+# Datapacks:
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-points-of-origin-poo)
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#creating-custom-symbols)
 * [Adding a dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Tutorials/#adding-a-dimension-to-stargate-network)
