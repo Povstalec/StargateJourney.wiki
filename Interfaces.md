@@ -3,7 +3,7 @@ They also allow the Stargates to be dialed with computers from [ComputerCraft](h
 
 # Basic Interface
 * Peripheral name: `basic_interface`
-## Available Commands
+## Basic Interface Commands
 * `disconnectStargate()` If the Stargate is connected, the command disconnects it. If it isn't connected, the Stargate will be reset.
 * `isConnectedToStargate()` Returns true if the Basic Interface is connected to a Stargate, otherwise returns false
 * `getStargateEnergy()` Returns the energy (in FE) the Stargate has stored
