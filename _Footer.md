@@ -16,7 +16,7 @@ StargateJourney is a Stargate Mod for Minecraft with many additions, such as a S
 
 # Mechanics
 
-* [Stargates](https://github.com/Povstalec/StargateJourney/wiki/Stargates#stargates)
+* [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargates#stargate)
 
 * [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
 
