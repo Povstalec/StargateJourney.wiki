@@ -2,7 +2,7 @@ Interfaces are blocks through which you can send energy to Stargates.
 They also allow the Stargates to be dialed with computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
 
 # Basic Interface
-
+* Perihperal name: `basic_interface`
 ## Available Commands
 * `disconnectStargate()` If the Stargate is connected, the command disconnects it. If it isn't connected, the Stargate will be reset.
 * `isConnectedToStargate()` Returns true if the Basic Interface is connected to a Stargate, otherwise returns false
@@ -16,5 +16,7 @@ They also allow the Stargates to be dialed with computers from [ComputerCraft](h
 * `lowerChevron()` Lowers the chevron, if it can be lowered (can't be lowered, it it's not raised)
 
 # Crystal Interface
+* Perihperal name: `crystal_interface`
 
 # Advanced Crystal Interface
+* Perihperal name: `advanced_crystal_interface`
