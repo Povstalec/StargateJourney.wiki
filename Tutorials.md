@@ -25,16 +25,7 @@ Depends on the strongest Redstone Signal the Stargate is receiving:
 * `Strength 0`: Stargate will attempt to lower its chevron and encode the current Symbol
 
 ### Manual Dialing with Computers:
-Connect a Basic Interface to the Stargate by placing it to face any of the block that form the Stargate. Connect a Computer to the Basic Interface (the Peripheral is called `basic_interface`). The following commands are at your disposal:
-* `isConnectedToStargate()` returns true if the Basic Interface is connected to a Stargate, otherwise returns false
-* `getStargateEnergy()` returns the energy (in FE) the Stargate has stored
-* `getOpenTime()` returns the number of Ticks the Stargate has been active for, returns 0 if it's inactive
-* `isCurrentSymbol(int symbol)` returns true if the current Symbol is the same as `symbol`
-* `getChevronsEngaged()` returns the number of chevrons that have been engaged
-* `rotateClockwise(int symbol)` rotates the Stargate to the desired `symbol` clockwise (will stop if the Basic Interface is destroyed)
-* `rotateAntiClockwise(int symbol)` rotates the Stargate to the desired `symbol` anti-clockwise (will stop if the Basic Interface is destroyed)
-* `raiseChevron()` raises the chevron, if it can be raised (can't be raised if it's already raised or if the current Symbol has already been encoded)
-* `lowerChevron()` lowers the chevron, if it can be lowered (can't be lowered, it it's not raised)
+Connect a Basic Interface to the Stargate by placing it to face any of the block that form the Stargate. Connect a Computer to the Basic Interface (the Peripheral is called `basic_interface`). [List of commands you can use](https://github.com/Povstalec/StargateJourney/wiki/Interfaces#basic-interface-commands)
 
 ## Creating Custom Points of Origin (PoO)
 1. Create a new folder called **point_of_origin** in `/data/<namespace>/sgjourney`
