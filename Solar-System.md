@@ -10,7 +10,7 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 
 ## Nether
 * Galaxy: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way)
-* Dimension: minecraft:the_neteher
+* Dimension: minecraft:the_nether
 * Point of Origin: Wither
 * Symols: Milky Way
 * Extragalactic Address: -1-35-6-31-15-28-32-
