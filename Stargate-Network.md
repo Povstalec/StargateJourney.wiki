@@ -13,3 +13,23 @@ Estabilishing different connections requires energy (currently disabled by defau
 * `System-wide connection` is a connection between two Stargates which are either in the same Dimension, or in two Dimensions which are both part of the same Solar System. The only way to estabilish a System-wide connection is through a 9-chevron Address. Default energy cost of the connection is 50 000 FE.
 * `Interstellar connection` is a connection between two Stargates in the same Galaxy. Default energy cost of the connection is 100 000 FE.
 * `Intergalctic connection` is a connection between two Stargates in different Galaxies, or with a Stargate located outside of any Galaxy. Default energy cost of the connection is 100 000 000 000 FE.
+
+# Versions
+Stargate Network has gone through multiple versions, each with different mechanics.
+
+## Version 0
+* **First used in:** `Stargate Journey 0.4.0`
+* **Last used in:** `Stargate Journey 0.5.1`
+* Version 0 used a Primary Stargate system, which would designate the oldest Stargate in a given Solar System as the Primary Stargate, which would receive all incoming connections.
+
+## Version 1
+* **First used in:** `Stargate Journey 0.5.2`
+* **Last used in:** `Stargate Journey 0.5.4`
+
+## Version 2
+* **First used in:** `Stargate Journey 0.6.0`
+* **Last used in:** `Stargate Journey 0.6.0`
+
+## Version 3
+* **First used in:** `Stargate Journey 0.6.1`
+* **Last used in:** Still used as of the newest version (Stargate Journey 0.6.1)
