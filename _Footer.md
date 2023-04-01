@@ -12,7 +12,7 @@ StargateJourney is a Stargate Mod for Minecraft with many additions, such as a S
 
 ## Biomes
 
-## Commands
+## [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
 
 # Mechanics
 
