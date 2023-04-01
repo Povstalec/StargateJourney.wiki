@@ -25,7 +25,7 @@ Depends on the strongest Redstone Signal the Stargate is receiving:
 * `Strength 0`: Stargate will attempt to lower its chevron and encode the current Symbol
 
 ### Manual Dialing with Computers:
-Connect a Basic Interface to the Stargate by placing it to face any of the block that form the Stargate. Connect a Computer to the Basic Interface (the Peripheral is called `basic_interface`). [List of commands you can use](https://github.com/Povstalec/StargateJourney/wiki/Interfaces#basic-interface-commands)
+Connect a Basic Interface to the Stargate by placing it to face any of the block that form the Stargate. Connect a Computer to the Basic Interface (the Peripheral is called `basic_interface`). List of commands you can use can be found [here](https://github.com/Povstalec/StargateJourney/wiki/Interfaces#basic-interface-commands).
 
 ## Creating Custom Points of Origin (PoO)
 1. Create a new folder called **point_of_origin** in `/data/<namespace>/sgjourney`
