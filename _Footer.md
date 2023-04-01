@@ -16,12 +16,12 @@ StargateJourney is a Stargate Mod for Minecraft with many additions, such as a S
 
 # Mechanics
 
-* [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargates#stargate)
+* [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
 
 * [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
 
-* [Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#galaxies)
+* [Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
 
-* [Solar System](https://github.com/Povstalec/StargateJourney/wiki/Solar-System#solar-systems)
+* [Solar System](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
 
 # [Tutorials](https://github.com/Povstalec/StargateJourney/wiki/Tutorials)
