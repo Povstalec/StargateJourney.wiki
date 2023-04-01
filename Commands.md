@@ -27,7 +27,7 @@ Player is in the `minecraft:the_end` Dimension, which is in both Milky Way and P
 
 ## /sgjourney stargateNetwork extragalacticAddress [dimension]
 * Accessible in Survival: `True`
-Returns the 8-Chevron Address of the selected Dimension.
+* Returns the 8-Chevron Address of the selected Dimension.
 Player is in the `minecraft:overworld` Dimension, which is only in the Milky Way Galaxy
 > /sgjourney stargateNetwork address minecraft:the_end
 > * The extragalactic address of sgjourney:lantea is:
@@ -35,18 +35,18 @@ Player is in the `minecraft:overworld` Dimension, which is only in the Milky Way
 
 ## /sgjourney stargateNetwork forceStellarUpdate
 * Accessible in Survival: `True`
-Forces the Stargate Network to perform a [Stellar Update](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network/stellar-update).
+* Forces the Stargate Network to perform a [Stellar Update](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network/stellar-update).
 
 ## /sgjourney stargateNetwork getAllStargates [dimension]
 * Accessible in Survival: `True`
-Returns the 9-Chevron Addresses and positions of all Stargates that have been registered to the Stargate Network in the selected Dimension.
+* Returns the 9-Chevron Addresses and positions of all Stargates that have been registered to the Stargate Network in the selected Dimension.
 
 ## /sgjourney stargateNetwork version
 * Accessible in Survival: `True`
-Returns the current [Version of the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network#versions).
+* Returns the current [Version of the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network#versions).
 
 # Transport Rings Network Commands
 
 ## /sgjourney ringsNetwork getAllRings [dimension]
 * Accessible in Survival: `True`
-Returns the positions of all Transport Rings that have been registered to the Transport Rings Network in the selected Dimension.
+* Returns the positions of all Transport Rings that have been registered to the Transport Rings Network in the selected Dimension.
