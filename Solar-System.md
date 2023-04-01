@@ -1,4 +1,3 @@
-# Solar Systems
 In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which share an Address, Symbols and Point of Origin
 
 # List of currently added Solar Systems
