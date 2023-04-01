@@ -34,7 +34,7 @@ Stargate Network has gone through multiple versions, each with different mechani
 ## Version 0
 * **First used in:** `Stargate Journey 0.4.0`
 * **Last used in:** `Stargate Journey 0.5.1`
-* Version 0 used a Primary Stargate system, which would designate the oldest Stargate in a given Solar System as the Primary Stargate, which would receive all incoming connections.
+> * Version 0 used a Primary Stargate system, which would designate the oldest Stargate in a given Solar System as the Primary Stargate, which would receive all incoming connections.
 
 ## Version 1
 * **First used in:** `Stargate Journey 0.5.2`
@@ -48,6 +48,6 @@ Stargate Network has gone through multiple versions, each with different mechani
 * **First used in:** `Stargate Journey 0.6.1`
 * **Last used in:** Still used as of the newest version (Stargate Journey 0.6.1)
 Changes:
-* Nether Address in Milky Way is changed from -8-7-6-5-4-3- to -27-23-4-34-12-28-
-* End Address in Milky Way is changed from -1-2-3-4-5-6- to -13-24-2-19-3-30-
-* End Address in Pegasus is changed from -1-2-3-4-5-6- to -19-30-6-13-3-24-
+> * Nether Address in Milky Way is changed from -8-7-6-5-4-3- to -27-23-4-34-12-28-
+> * End Address in Milky Way is changed from -1-2-3-4-5-6- to -13-24-2-19-3-30-
+> * End Address in Pegasus is changed from -1-2-3-4-5-6- to -19-30-6-13-3-24-
