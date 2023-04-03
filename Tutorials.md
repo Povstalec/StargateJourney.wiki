@@ -168,6 +168,6 @@ The structure inside each of the files should look like this:
 }
 ```
 * `name` is the name of the Galaxy.
-* `type` currently specifies the [size of the Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#galaxy-size).
+* `type` currently specifies the [size of the Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#galaxy-size).
 * `default_symbols` refers to the Symbols which are used by randomly generated Solar Systems inside this galaxy.
 * `solar_systems` is a list of Solar Systems you wish to include in the Galaxy. Each Solar System is created with a pair consisting of `solar_system`, which holds the registry name of the system and `address`, which is an array consisting of 6 numbers, with the lowest allowed value being 1.
