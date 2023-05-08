@@ -7,6 +7,7 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Point of Origin: Terra
 * Symols: Milky Way
 * Extragalactic Address: -1-35-4-31-15-30-32-
+* [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way) Address: -27-25-4-35-10-28-
 
 ## Nether
 * Galaxy: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way)
@@ -14,6 +15,7 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Point of Origin: Wither
 * Symols: Milky Way
 * Extragalactic Address: -1-35-6-31-15-28-32-
+* [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way) Address: -27-23-4-34-12-28-
 
 ## End
 * Galaxies: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way), [Pegasus](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#pegasus)
@@ -21,6 +23,8 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Point of Origin: Ender Eye
 * Symols: Milky Way
 * Extragalactic Address: -18-24-8-16-7-35-30-
+* [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way) Address: -13-24-2-19-3-30-
+* [Pegasus](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#pegasus) Address: -14-30-6-13-17-23-
 
 ## Abydos
 * Galaxy: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way)
@@ -28,13 +32,15 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Point of Origin: Abydos
 * Symols: Milky Way
 * Extragalactic Address: -1-26-6-14-31-11-29-
+* [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way) Address: -26-6-14-31-11-29-
 
 ## Chulak
 * Galaxy: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way)
 * Dimension: sgjourney:chulak
-* Point of Origin: Anubis
+* Point of Origin: Apophis
 * Symols: Milky Way
 * Extragalactic Address: -1-8-2-22-14-36-19-
+* [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way) Address: -8-1-22-14-36-19-
 
 ## Lantea
 * Galaxy: [Pegasus](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#pegasus)
@@ -42,3 +48,4 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Point of Origin: Subido
 * Symols: Pegasus
 * Extragalactic Address: -18-20-1-15-14-7-19-
+* [Pegasus](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#pegasus) Address: -29-5-17-34-6-12-
