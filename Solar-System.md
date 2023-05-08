@@ -20,7 +20,7 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Dimension: minecraft:the_end
 * Point of Origin: Ender Eye
 * Symols: Milky Way
-* Extragalactic Address: -11-24-8-16-7-35-30-
+* Extragalactic Address: -18-24-8-16-7-35-30-
 
 ## Abydos
 * Galaxy: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxies#milky-way)
