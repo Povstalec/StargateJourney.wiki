@@ -41,4 +41,4 @@ Galaxy Size dictates the Size of the Galaxy and by extension, the maximum number
 * Address: -29-5-17-34-6-12-
 
 ### [End](https://github.com/Povstalec/StargateJourney/wiki/Solar-Systems#end)
-* Address: -19-30-6-13-3-24-
+* Address: -14-30-6-13-17-23-
