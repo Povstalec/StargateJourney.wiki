@@ -1,3 +1,6 @@
+## Generation
+By default, two Stargates generate in the Overworld and then one Stargate generates in each of the Dimensions added by Stargate Journey. Other Dimensions like Nether and End are still reachable through the Stargate Network, but they do not have their own Stargates by default.
+
 ## Symbols
 Stargates use Addresses to dial other Stargates. These Addresses are formed by Symbols and while there dozens upon dozens of Symbols in the mod, all of them fit under one of these two categories:
 
