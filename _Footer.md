@@ -3,6 +3,8 @@
 # Info
 StargateJourney is a Stargate Mod for Minecraft with many additions, such as a Stargate Network system which aims to resemble the Stargate Network from the Stargate franchize and Planets which you can explore.
 (Honetly, they are pretty empty now...)
+# Frequently Asked Questions (FAQ)
+
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
 
 ## Items
