@@ -1,2 +1,5 @@
-## I dialed the Address of Nether/End/Other Dimensions and the game is telling me "Dialed Solar System has no Stargates"
+## I dialed the Address of Nether/End/Other Dimensions, why is the game telling me "Dialed Solar System has no Stargates" ?
 Stargates only generate in the Overworld and Dimensions added by Stargate Journey. Other Dimensions have their own Addresses and can house Stargates, but unless you use a Datapack, they won't generate Stargates by default. If you want to make a Dimension generate Stargates, follow this [Tutorial](https://github.com/Povstalec/StargateJourney/wiki/Tutorials/#adding-a-dimension-to-stargate-network)
+
+## I dialed a Milky Way Stargate, why isn't it rotating?
+Rotating Milky Way Stargates is an actual game mechanic called [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#dialing) which is only achieved through the use of Redstone or Computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
