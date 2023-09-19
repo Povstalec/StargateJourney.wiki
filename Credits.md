@@ -19,3 +19,6 @@ Code for GUI shift-clicking
 
 ### TelepathicGrunt
 Structure generation code
+
+### SquidDev
+Fixing Interface code
