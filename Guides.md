@@ -1,5 +1,5 @@
 # Gameplay:
-* [Finding the Stargate](https://github.com/Povstalec/StargateJourney/wiki/Guides/finding-the-stargate)
+* [Finding the Stargate](https://github.com/Povstalec/StargateJourney/wiki/Guides#finding-the-stargate)
 * [Dialing](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing)
 # Datapacks:
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Guides#creating-custom-points-of-origin-poo)
