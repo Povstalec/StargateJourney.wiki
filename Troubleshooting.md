@@ -8,7 +8,7 @@ If you're on version 0.6.0 and above
 > As of 0.6.6 this command can no longer be used in Survival
 If you can't use the command:
 1. Go to your `saves/<world name here>/data` folder
-2. Delete **sgjourney-stargate_network.dat**
+2. Delete `sgjourney-stargate_network.dat`
 > **UNDER NO CIRCUMSTANCES EVER DELETE `sgjourney-block_enties.dat`** it holds info with locations of all the block entities, like Stargates and Transport Rings and deleting it means Stargate Network won't be able to find the Stargates anymore.
 3. After all that, simply log in to your world again to let the Stargate Network regenerate and everything should be fine
 
