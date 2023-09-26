@@ -47,25 +47,25 @@ Stellar updates are essentially updates to the Stargate Network which ensure the
 3. Outside of the game by deleting the `sgjourney-stargate_network` file from the World's `data` folder
 
 # Versions
-Stargate Network has gone through multiple versions, each with different mechanics.
+Stargate Network has gone through multiple versions, each with slightly different mechanics.
 
 ## Version 0
 * **First used in:** `Stargate Journey 0.4.0`
 * **Last used in:** `Stargate Journey 0.5.1`
 > * Version 0 used a Primary Stargate system, which would designate the oldest Stargate in a given Solar System as the Primary Stargate, which would receive all incoming connections.
 
-## Version 1
+### Version 1
 * **First used in:** `Stargate Journey 0.5.2`
 * **Last used in:** `Stargate Journey 0.5.4`
 * Changes:
 
-## Version 2
+### Version 2
 * **First used in:** `Stargate Journey 0.6.0`
 * **Last used in:** `Stargate Journey 0.6.0`
 * Changes:
 > * Removed the Primary Stargate system in favor of Preferred Stargate System.
 
-## Version 3
+### Version 3
 * **First used in:** `Stargate Journey 0.6.1`
 * **Last used in:** `Stargate Journey 0.6.2`
 * Changes:
@@ -73,11 +73,11 @@ Stargate Network has gone through multiple versions, each with different mechani
 > * End Address in Milky Way is changed from -1-2-3-4-5-6- to -13-24-2-19-3-30-
 > * End Address in Pegasus is changed from -1-2-3-4-5-6- to -19-30-6-13-3-24-
 
-## Version 4
+### Version 4
 * **First used in:** `Stargate Journey 0.6.3`
 * **Last used in:** `Stargate Journey 0.6.5`
 
-## Version 5
+### Version 5
 * **First used in:** `Stargate Journey 0.6.6`
 * **Last used in:** Still used as of the newest version (Stargate Journey 0.6.7)
 * Changes:
