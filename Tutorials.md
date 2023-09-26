@@ -13,7 +13,10 @@
 
 
 ## Dialing
-To connect your Stargate to another one, you first need to dial your Stargate. There are currently two ways to dial. First one is through the use of a DHD. To dial with a DHD, simply click on the buttons representing the Symbols of an Address in a specific order, then once you've encoded the whole Address appropriate for the desired [connection type](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network#connections), press the big round button in the center to automatically input the Point of Origin, which confirms the Address and starts the connection. The other way to dial is manually. During manual dialing, the ring of the Stargate will rotate. The topmost Symbol is the one which will be encoded. Once you've encoded the whole Address, you must lock the Point of Origin to confirm the Address and start the connection. Only some Stargates can be dialed manually (currently only Milky Way Stargate). You can dial manually with either:
+To connect your Stargate to another one, you first need to dial your Stargate. There are currently two ways to dial. First one is through the use of a DHD. To dial with a DHD, simply click on the buttons representing the Symbols of an Address in a specific order, then once you've encoded the whole Address appropriate for the desired [connection type](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network#connections), press the big round button in the center to automatically input the Point of Origin, which confirms the Address and starts the connection. 
+
+## Manual Dialing
+The other way to dial is manually. During manual dialing, the ring of the Stargate will rotate. The topmost Symbol is the one which will be encoded. Once you've encoded the whole Address, you must lock the Point of Origin to confirm the Address and start the connection. Only some Stargates can be dialed manually (currently only Milky Way Stargate). You can dial manually with either:
 * Redstone
 * Basic Interface + Computer (Must have CC:Tweaked)
 
