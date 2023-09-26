@@ -9,14 +9,14 @@ If you're on version 0.6.0 and above
 If you can't use the command:
 1. Go to your `saves/<world name here>/data` folder
 2. Delete **sgjourney-stargate_network.dat**
-> **UNDER NO CIRCUMSTANCES EVER DELETE sgjourney-block_enties.dat** it holds info with locations of all the block entities, like Stargates and Transport Rings and deleting it means Stargate Network won't be able to find the Stargates anymore.
+> **UNDER NO CIRCUMSTANCES EVER DELETE `sgjourney-block_enties.dat`** it holds info with locations of all the block entities, like Stargates and Transport Rings and deleting it means Stargate Network won't be able to find the Stargates anymore.
 3. After all that, simply log in to your world again to let the Stargate Network regenerate and everything should be fine
 
 ### Addresses are randomized after updating my world's sgjourney to 0.6.6 even though they weren't before
 1. Either:
 - Change use_datapack_addresses int your config to true
 - Delete your config altogether and let it regenerate
-2. Afterwards, go to your **saves** folder and open the world file you want to change
-3. Open **data** and delete **sgjourney-stargate_network_settings.dat**, **sgjourney-stargate_network.dat** and **sgjourney-universe.dat**
-> **UNDER NO CIRCUMSTANCES EVER DELETE sgjourney-block_enties.dat** it holds info with locations of all the block entities, like Stargates and Transport Rings and deleting it means Stargate Network won't be able to find the Stargates anymore.
+2. Open your `saves/<world name here>/data` folder
+3. Delete `sgjourney-stargate_network_settings.dat`, `sgjourney-stargate_network.dat` and `sgjourney-universe.dat`
+> **UNDER NO CIRCUMSTANCES EVER DELETE `sgjourney-block_enties.dat`** it holds info with locations of all the block entities, like Stargates and Transport Rings and deleting it means Stargate Network won't be able to find the Stargates anymore.
 4. After all that, simply log in to your world again to let the Stargate Network regenerate and everything should be fine
