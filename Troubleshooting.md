@@ -1,5 +1,8 @@
 **If you can't find a solution to your problem on this page or one of the below provided solutions doesn't work, you can visit the [Discord Server](https://discord.gg/VDSqzdBqRd) and ask there.**
 
+* [Stargate is not dialing/not disconnecting/causing any kind of trouble](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#stargate-is-not-dialingnot-disconnectingcausing-any-kind-of-trouble)
+* [Addresses are randomized after updating my world's sgjourney to 0.6.6 even though they weren't before](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#addresses-are-randomized-after-updating-my-worlds-sgjourney-to-066-even-though-they-werent-before)
+
 # Stargate is not dialing/not disconnecting/causing any kind of trouble
 If you're on version below 0.6.0
 *  Use the `/sgjourney stargateNetwork reload` or `/sgjourney stargateNetwork regenerate`
