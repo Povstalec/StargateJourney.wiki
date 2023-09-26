@@ -18,17 +18,23 @@ To get an Address of a Dimension, simply use one of the following commands:
 
 # Connections
 Estabilishing different connections requires energy (currently disabled by default, can be enabled in the config) and each type of connection has a different energy cost. There are 3 kinds of Connections you can estabilish when using a Stargate:
-* `System-wide connection` is a connection between two Stargates which are either in the same Dimension, or in two Dimensions which are both part of the same Solar System. The only way to estabilish a System-wide connection is through a 9-chevron Address. Default energy cost of the connection is 50 000 FE.
+* `System-wide connection` is a connection between two Stargates which are either in the same Dimension, or in two Dimensions which are both part of the same Solar System
+* The only way to estabilish a System-wide connection is through a 9-chevron Address
+* Default energy cost of the connection is 50 000 FE.
 * Address will always take the form of -A-B-C-D-E-F-G-H-
 > * An example of this would be using a Stargate that's on Abydos to dial another Stargate on Abydos
 > * (Example Address: -32-14-5-19-6-18-31-35)
 
-* `Interstellar connection` is a connection between two Stargates in the same Galaxy. Default energy cost of the connection is 100 000 FE. A connection can be estabilished with either an 7-chevron, 8-chevron or a 9-chevron Address.
+* `Interstellar connection` is a connection between two Stargates in the same Galaxy
+* A connection can be estabilished with either an 7-chevron, 8-chevron or a 9-chevron Address
+* Default energy cost of the connection is 100 000 FE
 * Address can take the form of -A-B-C-D-E-F-G-H-,  -A-B-C-D-E-F-G- or  -A-B-C-D-E-F-
 > * An example of this would be dialing Abydos from Earth
 > * (Example Address: -26-6-14-31-11-29-)
 
-* `Intergalctic connection` is a connection between two Stargates in different Galaxies, or with a Stargate located outside of any Galaxy. Default energy cost of the connection is 100 000 000 000 FE. A connection can be estabilished with an 8-chevron or a 9-chevron Address.
+* `Intergalctic connection` is a connection between two Stargates in different Galaxies, or with a Stargate located outside of any Galaxy
+* A connection can be estabilished with an 8-chevron or a 9-chevron Address
+* Default energy cost of the connection is 100 000 000 000 FE
 * Address can take a form that looks like this -A-B-C-D-E-F-G- or this -A-B-C-D-E-F-G-H-
 > * An example of this would be dialing Lantea from Earth 
 > * (Example Address: -18-20-1-15-14-7-19-)
