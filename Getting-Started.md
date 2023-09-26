@@ -1,3 +1,5 @@
+Though still unfinished, Stargate Journey aims to replicate the exploration aspect of the Stargate Franchise. That is the main reason why you won't immediately be able to create Stargates and instead, will have to find them.
+
 # Survival
 ## Finding the Stargate
 > Applies to version 0.6.7 and under, progression system will change in future versions
