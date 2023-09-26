@@ -50,7 +50,9 @@
 
 
 # Dimensions
-
+* Abydos
+* Chulak
+* Lantea
 
 # Biomes
 
