@@ -34,6 +34,7 @@
 * PDA
 * Hand Device
 * Ring Remote
+* Zero Point Module
 
 ### Crystals
 * Large Control Crystal
