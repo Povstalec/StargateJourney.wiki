@@ -2,9 +2,9 @@
 
 ### Stargate is not dialing/not disconnecting/causing any kind of trouble
 If you're on version below 0.6.0
-*  Use the **/sgjourney stargateNetwork reload** or **/sgjourney stargateNetwork regenerate**
+*  Use the `/sgjourney stargateNetwork reload` or `/sgjourney stargateNetwork regenerate`
 If you're on version 0.6.0 and above
-* Use the **/sgjourney stargateNetwork forceStellarUpdate**
+* Use the `/sgjourney stargateNetwork forceStellarUpdate`
 > As of 0.6.6 this command can no longer be used in Survival
 If you can't use the command:
 1. Go to your **saves** folder and open the world file
