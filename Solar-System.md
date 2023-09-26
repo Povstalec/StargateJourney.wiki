@@ -3,7 +3,7 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 # List of currently added Solar Systems
 ## Terra
 * Galaxy: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#milky-way)
-* Dimension: minecraft:overworld
+* Dimensions: minecraft:overworld, ad_astra:earth_orbit, ad_astra:moon, ad_astra:moon_orbit, ad_astra:mars, ad_astra:mars_orbit, ad_astra:mercury, ad_astra:mercury_orbit, ad_astra:venus, ad_astra:venus_orbit
 * Point of Origin: Terra
 * Symols: Milky Way
 * Extragalactic Address: -1-35-4-31-15-30-32-
