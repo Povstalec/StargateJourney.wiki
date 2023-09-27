@@ -3,3 +3,7 @@ Stargates only generate in the Overworld and Dimensions added by Stargate Journe
 
 ## I dialed a Milky Way Stargate, why isn't it rotating?
 Rotating Milky Way Stargates is an actual game mechanic called [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#dialing) which is only achieved through the use of Redstone or Computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
+
+## What is the Address of <insert dimension name here>
+Depending on your config/Stargate Network Settings, the Address may be the same as default or randomized.
+A list of Solar Systems and their default Addresses can be found [here](https://github.com/Povstalec/StargateJourney/wiki/Solar-System).
