@@ -1,3 +1,5 @@
+# [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started)
+
 # [Frequently Asked Questions (FAQ)](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-(FAQ))
 
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
