@@ -12,5 +12,5 @@ Though still unfinished, Stargate Journey aims to replicate the exploration aspe
 6. X on the map marks the spot, dig down and find the Buried Stargate
 
 ## Dialing the Stargate for the first time
-- At the top of the Buried Stargate, there should be a Cartouche that holds the Address to Abydos (You can right-click on it to get the address as a string of numbers). You can [dial](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing) the gate using the DHD found near  the Buried Stargate or dial [manually](https://github.com/Povstalec/StargateJourney/wiki/Guides#manual-dialing).
+- At the top of the Buried Stargate, there should be a Cartouche that holds the Address to Abydos (You can right-click on it to get the address as a string of numbers). You can [dial](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing) the gate using the DHD found near  the Buried Stargate or [dial manually](https://github.com/Povstalec/StargateJourney/wiki/Guides#manual-dialing).
 > Whenever a dimension is dialed for the first time, the game may lag for a few seconds because it's generating new chunks.
