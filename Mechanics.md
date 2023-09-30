@@ -1,4 +1,3 @@
-
 # [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
 
 # [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
