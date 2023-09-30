@@ -62,3 +62,5 @@
 
 
 # [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
+
+# [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
