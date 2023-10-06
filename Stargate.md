@@ -30,3 +30,43 @@ Only one Stargate will generate per dimension by default(the only exception to t
 * Generation: 3
 * Only displays 36 Symbols at a time, but can actually dial any Symbol
 * When placed, it will use the set of Symbols belonging to the Solar System it is currently in. When broken and placed in another Solar System, it will switch to that Solar System's Symbols.
+
+## Feedback Codes
+Whenever Stargate performs any action that may succeed or fail, it will return a Feedback Code, which may be used to better understand what caused the success or failure. The codes are return in the form of an integer, with error codes being negative integers and success codes being positive.
+
+* `0` NONE
+
+### Success Codes
+* `1` SYMBOL_ENCODED
+* `2` CONNECTION_ESTABILISHED_SYSTEM_WIDE
+* `3` CONNECTION_ESTABILISHED_INTERSTELLAR
+* `4` CONNECTION_ESTABILISHED_INTERGALACTIC
+* `7` CONNECTION_ENDED_BY_DISCONNECT
+* `8` CONNECTION_ENDED_BY_POINT_OF_ORIGIN
+* `9` CONNECTION_ENDED_BY_NETWORK
+* `10` CONNECTION_ENDED_BY_AUTOCLOSE
+* `11` CHEVRON_RAISED
+
+### Error Codes
+* `-1` UNKNOWN_ERROR
+* `-2` SYMBOL_IN_ADDRESS
+* `-3` SYMBOL_OUT_OF_BOUNDS
+* `-4` INCOPLETE_ADDRESS
+* `-5` INVALID_ADDRESS
+* `-6` NOT_ENOUGH_POWER
+* `-7` SELF_OBSTRUCTED
+* `-8` TARGET_OBSTRUCTED
+* `-9` SELF_DIAL
+* `-10` SAME_SYSTEM_DIAL
+* `-11` ALREADY_CONNECTED
+* `-12` NO_GALAXY
+* `-13` NO_DIMENSIONS
+* `-14` NO_STARGATES
+* `-15` EXCEEDED_CONNECTION_TIME
+* `-16` RAN_OUT_OF_POWER
+* `-17` CONNECTION_REROUTED
+* `-18` WRONG_DISCONNECT_SIDE
+* `-19` STARGATE_DESTROYED
+* `-20` TARGET_STARGATE_DOES_NOT_EXIST
+* `-21` CHEVRON_ALREADY_RAISED
+* `-22` CHEVRON_ALREADY_LOWERED
