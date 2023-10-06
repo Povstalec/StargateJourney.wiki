@@ -79,7 +79,7 @@ Rotates the Stargate to the desired `symbol` clockwise (will stop if the Basic I
 
 ### `stargate_disconnected` Feedback Code
 > Fired whenever a Connection is ended
-1. `Feedback Code` - `Int` value of the Feedback Code with the details of how the Connection was ended
+1. `Feedback Code` - `Int` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended
 
 ### `stargate_deconstructing_entity` Traveler Type, Display Name, UUID, Disintegrated
 > Fired whenever an Entity enters the Wormhole
