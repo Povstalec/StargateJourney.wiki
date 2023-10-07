@@ -4,6 +4,10 @@ Stargates only generate in the Overworld and Dimensions added by Stargate Journe
 ## I dialed a Milky Way Stargate, why isn't it rotating?
 Rotating Milky Way Stargates is an actual game mechanic called [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#dialing) which is only achieved through the use of Redstone or Computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
 
-## What is the Address of <insert dimension name here>
+## What is the Address of <insert dimension name here>?
 Depending on your config/Stargate Network Settings, the Address may be the same as default or randomized.
 A list of Solar Systems and their default Addresses can be found [here](https://github.com/Povstalec/StargateJourney/wiki/Solar-System).
+
+## How can I find the 9-chevron Address of my Stargate?
+If you break the Stargate and hover over the Item, you will see a field that says ID followed by a string of numbers. Those numbers are the Address.
+If you're in Creative Mode, you can also use the PDA. Just right-click on any block that makes up the Stargate and open your chat window. You'll see the ID Address there.
