@@ -14,3 +14,7 @@ Though still unfinished, Stargate Journey aims to replicate the exploration aspe
 ## Dialing the Stargate for the first time
 - At the top of the Buried Stargate, there should be a Cartouche that holds the Address to Abydos (You can right-click on it to get the address as a string of numbers). You can [dial](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing) the gate using the DHD found near  the Buried Stargate or [dial manually](https://github.com/Povstalec/StargateJourney/wiki/Guides#manual-dialing).
 > Whenever a dimension is dialed for the first time, the game may lag for a few seconds because it's generating new chunks.
+
+## Getting back home and finding more Addresses
+Once you've gotten to Abydos, you will need to explore the planet a bit before you can get back. Around the desert are scattered rock formations which have been dug out and inside is a room containing a Cartouche. This Cartouche may hold one of many Addresses to End, Nether, Chulak and a number of other dimensions you may have if you've installed other mods. However, an Address to Overworld has the highest likelyhood of generating, so once you've found that, you can go home.
+> Do note that while most of the Dimensions do have Addresses, not all of them have a Stargate. You'll have to bring your own Stargate there.
