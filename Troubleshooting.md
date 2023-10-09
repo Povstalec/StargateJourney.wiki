@@ -2,6 +2,7 @@
 
 * [Stargate is not dialing/not disconnecting/causing any kind of trouble](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#stargate-is-not-dialingnot-disconnectingcausing-any-kind-of-trouble)
 * [Addresses are randomized after updating my world's sgjourney to 0.6.6 even though they weren't before](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#addresses-are-randomized-after-updating-my-worlds-sgjourney-to-066-even-though-they-werent-before)
+* [I added the mod to an existing world and the Stargate isn't generating](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#i-added-the-mod-to-an-existing-world-and-the-stargate-isnt-generating)
 
 # Stargate is not dialing/not disconnecting/causing any kind of trouble
 If you're on version below 0.6.0
@@ -23,3 +24,8 @@ If you can't use the command:
 3. Delete `sgjourney-stargate_network_settings.dat`, `sgjourney-stargate_network.dat` and `sgjourney-universe.dat`
 > **UNDER NO CIRCUMSTANCES EVER DELETE `sgjourney-block_enties.dat`** it holds info with locations of all the block entities, like Stargates and Transport Rings and deleting it means Stargate Network won't be able to find the Stargates anymore.
 4. After all that, simply log in to your world again to let the Stargate Network regenerate and everything should be fine
+
+# I added the mod to an existing world and the Stargate isn't generating
+The Stargate structure can only generate in new chunks. By default, Stargate structures generate around the X=0, Z=0 coordinates and the maximum allowed offset from that position is 64 chunks. If you've already explored the world prior to adding Stargate Journey, you will need to offset the area in which Stargate structure can generate. To do this:
+1. Go to the Common Config and under the Stargate Network Config change stargate_generation_center_x_chunk_offset or stargate_generation_center_z_chunk_offset to some number of chunks further away, which you haven't generated yet
+> Note however, that the Archeologist Villager has a maximum range in which it can generate maps to the Stargate. If it's too far away from a Stargate structure, no map trade will be available.
