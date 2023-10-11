@@ -12,6 +12,10 @@ Player is in the `minecraft:overworld` Dimension, which is only in the Milky Way
 > * The address of minecraft:the_end in sgjourney:milky_way is:
 > * -13-24-2-19-3-30-
 
+Player is in the `minecraft:overworld` Dimension, which is only in the Milky Way Galaxy
+> /sgjourney stargateNetwork address sgjourney:lantea
+> * sgjourney:lantea is not located in sgjourney:milky_way
+
 Player is in the `sgjourney:lantea` Dimension, which is only in the Pegasus Galaxy
 > /sgjourney stargateNetwork address minecraft:the_end
 > * The address of minecraft:the_end in sgjourney:pegasus is:
