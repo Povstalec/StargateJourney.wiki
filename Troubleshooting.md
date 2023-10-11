@@ -26,7 +26,9 @@ If you can't use the command:
 4. After all that, simply log in to your world again to let the Stargate Network regenerate and everything should be fine
 
 # I added the mod to an existing world and the Stargate isn't generating
+>
 > Only works in v0.6.8+
+>
 The Stargate structure can only generate in new chunks. By default, Stargate structures generate in an area centered around the X=0, Z=0 coordinates and the maximum allowed offset from that center position is 64 chunks. If you've already explored the world prior to adding Stargate Journey, you will need to offset the area in which Stargate structure can generate. To do this:
 1. Go to the Common Config and under the Stargate Network Config change stargate_generation_center_x_chunk_offset or stargate_generation_center_z_chunk_offset to some number of chunks further away, which you haven't generated yet
 > Note however, that the Archeologist Villager has a maximum range in which it can generate maps to the Stargate. If it's too far away from a Stargate structure, no map trade will be available, so ideally, try to have this Villager be in the center of the area.
