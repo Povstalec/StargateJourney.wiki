@@ -5,9 +5,12 @@ Stargates only generate in the Overworld and Dimensions added by Stargate Journe
 Rotating Milky Way Stargates is an actual game mechanic called [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#dialing) which is only achieved through the use of Redstone or Computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
 
 ## What is the Address of `insert_dimension_name_here`?
+7/8-Chevron Addresses:  
 Depending on your config/Stargate Network Settings, the Address may be the same as default or randomized.
-A list of Solar Systems and their default Addresses can be found [here](https://github.com/Povstalec/StargateJourney/wiki/Solar-System).
+A list of Solar Systems and their default Addresses can be found [here](https://github.com/Povstalec/StargateJourney/wiki/Solar-System).  
+If you're in Survival Mode, you can find Addresses of different Dimensions on [Cartouches](https://github.com/Povstalec/StargateJourney/wiki/Cartouche) you may find when playing.
+If you're in Creative Mode, you can use the [[/sgjourney stargateNetwork address](https://github.com/Povstalec/StargateJourney/wiki/Commands#sgjourney-stargatenetwork-address-dimension)](https://github.com/Povstalec/StargateJourney/wiki/Commands#sgjourney-stargatenetwork-address-dimension) command to get the 7-Chevron Address, or the [/sgjourney stargateNetwork extragalacticAddress](https://github.com/Povstalec/StargateJourney/wiki/Commands#sgjourney-stargatenetwork-extragalacticaddress-dimension) command to get the 8-Chevron Address
 
-## How can I find the 9-chevron Address of my Stargate?
+## How can I find the 9-Chevron Address of my Stargate?
 If you break the Stargate and hover over the Item, you will see a field that says ID followed by a string of numbers. Those numbers are the Address.
 If you're in Creative Mode, you can also use the PDA. Just right-click on any block that makes up the Stargate and open your chat window. You'll see the ID Address there.
