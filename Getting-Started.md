@@ -15,6 +15,19 @@ Though still unfinished, Stargate Journey aims to replicate the exploration aspe
 - At the top of the Buried Stargate, there should be a Cartouche that holds the Address to Abydos (You can right-click on it to get the address as a string of numbers). You can [dial](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing) the gate using the DHD found near  the Buried Stargate or [dial manually](https://github.com/Povstalec/StargateJourney/wiki/Guides#manual-dialing).
 > Whenever a dimension is dialed for the first time, the game may lag for a few seconds because it's generating new chunks.
 
+## Mining Naquadah
+Once you've gotten to Abydos, you can start mining the most important material in Stargate Journey, Naqudah.  
+Naquadah comes in two forms:
+1) Raw Naqudah: A form of Naquadah that can be used to create Naquadah Alloy when combined with an Iron Ingot
+2) Pure Naquadah: A form of Naquadah that can be smelted into Weapons Grade Naquadah
+Both forms of Naquadah can be mined from Naquadah Ore, with Pure Naquadah being very rare (Fortune III is recommended when trying to mine Pure Naquadah).  
+Naquadah Ore is found in patches underground on Abydos, however, it is found in higher concentration inside Stone Spires, which generate in the Abydos Spires biome.
+
 ## Getting back home and finding more Addresses
-Once you've gotten to Abydos, you will need to explore the planet a bit before you can get back. Around the desert are scattered rock formations which have been dug out and inside is a room containing a Cartouche. This Cartouche may hold one of many Addresses to End, Nether, Chulak and a number of other dimensions you may have if you've installed other mods. However, an Address to Overworld has the highest likelyhood of generating, so once you've found that, you can go home.
+You will need to explore the planet a bit before you can get back. Around the desert are scattered rock formations which have been dug out and inside is a room containing a Cartouche. This Cartouche may hold one of many Addresses to End, Nether, Chulak and a number of other dimensions you may have if you've installed other mods. However, an Address to Overworld has the highest likelyhood of generating, so once you've found that, you can go home.
 > Do note that while most of the Dimensions do have Addresses, not all of them have a Stargate. You'll have to bring your own Stargate there.
+
+## Obtaining Liquid Naquadah
+Not implemented yet
+
+## Creating your own Stargate
