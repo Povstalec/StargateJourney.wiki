@@ -14,3 +14,6 @@ If you're in Creative Mode, you can use the [address](https://github.com/Povstal
 ## How can I find the 9-Chevron Address of my Stargate?
 If you break the Stargate and hover over the Item, you will see a field that says ID followed by a string of numbers. Those numbers are the Address.
 If you're in Creative Mode, you can also use the PDA. Just right-click on any block that makes up the Stargate and open your chat window. You'll see the ID Address there.
+
+## How do I make a Stargate?
+Not all Stargates are intended to be craftable, however, as of v0.6.8, you can make the Classic Stargate. Check out (Getting Started)[https://github.com/Povstalec/StargateJourney/wiki/Getting-Started#creating-your-own-stargate] to see how.
