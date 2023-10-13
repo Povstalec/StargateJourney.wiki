@@ -31,4 +31,5 @@ You will need to explore the planet a bit before you can get back. Around the de
 Not implemented yet
 
 ## Creating your own Stargate
-TBD
+Once you've obtained Naquadah Alloy, you can craft the Classic Stargate Base Block, Classic Stargate Chevron Block and Classic Stargate Ring Block. To create the Classic Stargate, place them down in the following in the following pattern and then right-click on the Base Block to confirm.
+![2023-10-06_12 23 03](https://github.com/Povstalec/StargateJourney/assets/64008165/8def03b8-a5a8-4648-a269-a3a21a09009b)
