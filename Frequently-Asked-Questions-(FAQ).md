@@ -17,3 +17,6 @@ If you're in Creative Mode, you can also use the PDA. Just right-click on any bl
 
 ## How do I make a Stargate?
 Not all Stargates are intended to be craftable, however, as of v0.6.8, you can make the Classic Stargate. Check out [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started#creating-your-own-stargate) to see how.
+
+## Is there an example of a ComputerCraft dialing program?
+Yes, there is a very basic example of a program to dial the Milky Way Stargate [here](https://github.com/Povstalec/StargateJourney-ComputerCraft-Programs).
