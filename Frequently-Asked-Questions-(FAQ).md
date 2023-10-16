@@ -26,6 +26,7 @@ Stargates only generate in the Overworld and Dimensions added by Stargate Journe
 
 ## I dialed a Milky Way Stargate, why isn't it rotating?
 Rotating Milky Way Stargates is an actual game mechanic called [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#dialing) which is only achieved through the use of Redstone or Computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
+> A designated Dialing Computer block is planned for the future for people who don't feel like copying long computer programs just so they can dial.
 
 ## What is the Address of `insert_dimension_name_here`?
 7/8-Chevron Addresses:  
