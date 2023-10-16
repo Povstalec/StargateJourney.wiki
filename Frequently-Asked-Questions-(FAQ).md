@@ -1,4 +1,7 @@
 # List of Frequently Asked Questions
+
+* [There is a bug I'm struggling with, how do I fix it?](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-playing-with-all-the-mods-9-and-ive-found-the-stargate-but-there-is-no-cartouche-nearby)
+
 * [I dialed the Address of Nether/End/Other Dimensions, why is the game telling me "Dialed Solar System has no Stargates" ?](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#i-dialed-the-address-of-netherendother-dimensions-why-is-the-game-telling-me-dialed-solar-system-has-no-stargates-)
 
 * [I dialed a Milky Way Stargate, why isn't it rotating?](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#i-dialed-a-milky-way-stargate-why-isnt-it-rotating)
@@ -14,6 +17,9 @@
 * [I'm playing with Common Stargates Datapack and I've found the Stargate, but there is no Cartouche nearby](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-playing-with-common-stargates-datapack-and-ive-found-the-stargate-but-there-is-no-cartouche-nearby)
 
 * [I'm playing with All The Mods 9 and I've found the Stargate, but there is no Cartouche nearby](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-playing-with-all-the-mods-9-and-ive-found-the-stargate-but-there-is-no-cartouche-nearby)
+
+## I'm having an issue with the mod, how do I fix it?
+Check out [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting) for more info.
 
 ## I dialed the Address of Nether/End/Other Dimensions, why is the game telling me "Dialed Solar System has no Stargates" ?
 Stargates only generate in the Overworld and Dimensions added by Stargate Journey. Other Dimensions have their own Addresses and can house Stargates, but unless you use a Datapack, they won't generate Stargates by default. If you want to make a Dimension generate Stargates, follow this [Guide](https://github.com/Povstalec/StargateJourney/wiki/Guides/#adding-a-dimension-to-stargate-network)
