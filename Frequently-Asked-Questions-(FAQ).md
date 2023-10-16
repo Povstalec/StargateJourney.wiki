@@ -18,6 +18,8 @@
 
 * [I'm playing with All The Mods 9 and I've found the Stargate, but there is no Cartouche nearby](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-playing-with-all-the-mods-9-and-ive-found-the-stargate-but-there-is-no-cartouche-nearby)
 
+
+
 ## I'm having an issue with the mod, how do I fix it?
 Check out [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting) for more info.
 
@@ -26,6 +28,9 @@ Stargates only generate in the Overworld and Dimensions added by Stargate Journe
 
 ## I dialed a Milky Way Stargate, why isn't it rotating?
 Rotating Milky Way Stargates is an actual game mechanic called [Manual Dialing](https://github.com/Povstalec/StargateJourney/wiki/Tutorials#dialing) which is only achieved through the use of Redstone or Computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
+
+## Is there an example of a ComputerCraft dialing program?
+Yes, there is a very basic example of a program to dial the Milky Way Stargate [here](https://github.com/Povstalec/StargateJourney-ComputerCraft-Programs).
 > A designated Dialing Computer block is planned for the future for people who don't feel like copying long computer programs just so they can dial.
 
 ## What is the Address of `insert_dimension_name_here`?
@@ -41,10 +46,6 @@ If you're in Creative Mode, you can also use the PDA. Just right-click on any bl
 
 ## How do I make a Stargate?
 Not all Stargates are intended to be craftable, however, as of v0.6.8, you can make the Classic Stargate. Check out [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started#creating-your-own-stargate) to see how.
-
-## Is there an example of a ComputerCraft dialing program?
-Yes, there is a very basic example of a program to dial the Milky Way Stargate [here](https://github.com/Povstalec/StargateJourney-ComputerCraft-Programs).
-> A designated Dialing Computer block is planned for the future for people who don't feel like copying long computer programs just so they can dial.
 
 ## I'm playing with Common Stargates Datapack and I've found the Stargate, but there is no Cartouche nearby
 When the Common Stargates Datapack is installed, not only can multiple Stargate Pedestals be found generating in a single dimension, the same applies to Cartouches. Simply look around the world until you see a structure that looks like the one pictured below:
