@@ -36,9 +36,8 @@ If you're in Creative Mode, you can also use the PDA. Just right-click on any bl
 Not all Stargates are intended to be craftable, however, as of v0.6.8, you can make the Classic Stargate. Check out [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started#creating-your-own-stargate) to see how.
 
 ## Is there an example of a ComputerCraft dialing program?
-Yes, there is a very basic example of a program to dial the Milky Way Stargate [here](https://github.com/Povstalec/StargateJourney-ComputerCraft-Programs).  
-
-A designated Dialing Computer block is planned for the future for people who don't feel like copying long computer programs just so they can dial.
+Yes, there is a very basic example of a program to dial the Milky Way Stargate [here](https://github.com/Povstalec/StargateJourney-ComputerCraft-Programs).
+> A designated Dialing Computer block is planned for the future for people who don't feel like copying long computer programs just so they can dial.
 
 ## I'm playing with Common Stargates Datapack and I've found the Stargate, but there is no Cartouche nearby
 When the Common Stargates Datapack is installed, not only can multiple Stargate Pedestals be found generating in a single dimension, the same applies to Cartouches. Simply look around the world until you see a structure that looks like the one pictured below:
