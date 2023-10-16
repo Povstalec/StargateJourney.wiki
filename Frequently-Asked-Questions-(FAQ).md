@@ -1,6 +1,6 @@
 # List of Frequently Asked Questions
 
-* [There is a bug I'm struggling with, how do I fix it?](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-playing-with-all-the-mods-9-and-ive-found-the-stargate-but-there-is-no-cartouche-nearby)
+* [I'm having an issue with the mod, how do I fix it?](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-having-an-issue-with-the-mod-how-do-i-fix-it)
 
 * [I dialed the Address of Nether/End/Other Dimensions, why is the game telling me "Dialed Solar System has no Stargates" ?](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#i-dialed-the-address-of-netherendother-dimensions-why-is-the-game-telling-me-dialed-solar-system-has-no-stargates-)
 
