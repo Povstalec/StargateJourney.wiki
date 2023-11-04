@@ -48,7 +48,7 @@ If you're in Creative Mode, you can also use the PDA. Just right-click on any bl
 Not all Stargates are intended to be craftable, however, as of v0.6.8, you can make the Classic Stargate. Check out [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started#creating-your-own-stargate) to see how.
 
 ## I'm playing with Common Stargates Datapack and I've found the Stargate, but there is no Cartouche nearby
-When the Common Stargates Datapack is installed, not only can multiple Stargate Pedestals be found generating in a single dimension, the same applies to Cartouches. Simply look around the world until you see a structure that looks like the one pictured below:
+When the Common Stargates Datapack is installed, Stargate Pedestals will generate around the world. However, unlike the Buried Stargate, these do not come with an Abydos Cartouche. Instead the Cartouches generate around the Overworld randomly, so just go and look around the world until you see a structure that looks like the one pictured below:
 ![2023-10-07_17 16 39](https://github.com/Povstalec/StargateJourney/assets/64008165/651bdbd5-f51d-435c-b6a2-6c37f6d0bbd2)
 
 ### I'm playing with All The Mods 9 and I've found the Stargate, but there is no Cartouche nearby
