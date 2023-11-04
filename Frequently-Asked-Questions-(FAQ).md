@@ -52,4 +52,4 @@ When the Common Stargates Datapack is installed, not only can multiple Stargate 
 ![2023-10-07_17 16 39](https://github.com/Povstalec/StargateJourney/assets/64008165/651bdbd5-f51d-435c-b6a2-6c37f6d0bbd2)
 
 ### I'm playing with All The Mods 9 and I've found the Stargate, but there is no Cartouche nearby
-See: [I'm playing with Common Stargates Datapack and I've found the Stargate, but there is no Cartouche nearby](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-playing-with-common-stargates-datapack-and-ive-found-the-stargate-but-there-is-no-cartouche-nearby)
+All The Mods 9 uses an altered version of the Common Stargates Datapack. See: [I'm playing with Common Stargates Datapack and I've found the Stargate, but there is no Cartouche nearby](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-%28FAQ%29#im-playing-with-common-stargates-datapack-and-ive-found-the-stargate-but-there-is-no-cartouche-nearby)
