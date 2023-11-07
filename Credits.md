@@ -22,3 +22,6 @@ Structure generation code
 
 ### SquidDev
 Fixing Interface code
+
+### tehgreatdoge
+Code contributions
