@@ -9,6 +9,9 @@ Stargate Pedestals, Jaffa House
 ### Kranyolsu
 Stargate Pedestals
 
+### tehgreatdoge
+Code contributions
+
 ## Other
 
 ### Carter Addon Pack
@@ -22,6 +25,3 @@ Structure generation code
 
 ### SquidDev
 Fixing Interface code
-
-### tehgreatdoge
-Code contributions
