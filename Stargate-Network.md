@@ -15,6 +15,10 @@ When dialing a Solar System with 7-chevron or 8-chevron Addresses, there may be 
 To get an Address of a Dimension, simply use one of the following commands:
 * `/sgjourney stargateNetwork address` to get the 7-chevron Address of a Dimension in the current Galaxy.
 * `/sgjourney stargateNetwork extragalacticAddress` to get the 8-chevron Address of a Dimension anywhere.
+* Find a **Naturally Generated** Cartouche.
+> Cartouches have Cartouche Tables similar to Chests with Loot Tables. You don't expect Chests you crafted yourself to have any Loot and just like that, Cartouches you place yourself won't have any interesting Addresses and will default to the Addresss of the Dimensions you've placed them in.
+* Give yourself a Cartouche with a Cartouche Table through commands, for example: `/give @p sjgourney:sandstone_cartouche{BlockEntityTag:{AddressTable:"sgjourney:cartouche_buried_gate"}}`
+> You can take a look at the [Cartouche Tables](https://github.com/Povstalec/StargateJourney/tree/main/src/main/resources/data/sgjourney/sgjourney/address_table) currently in the mod
 
 # Connections
 Estabilishing different connections requires energy (currently disabled by default, can be enabled in the config) and each type of connection has a different energy cost. There are 3 kinds of Connections you can estabilish when using a Stargate:
