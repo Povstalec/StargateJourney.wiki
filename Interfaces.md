@@ -36,6 +36,11 @@ Returns the energy (in FE) the Stargate has stored.
 * `isStargateConnected()` 
 Returns true if the Stargate is currently connected, otherwise returns false.
 
+### Universe / Pegasus / Tollan Stargate Commands
+
+* `engageSymbol()`
+Directly encodes the symbol specified in function argument.
+
 ### Milky Way Stargate Exclusive Commands
 
 * `endRotation()` 
