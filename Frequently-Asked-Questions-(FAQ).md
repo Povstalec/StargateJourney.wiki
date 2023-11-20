@@ -31,6 +31,8 @@ Rotating Milky Way Stargates is an actual game mechanic called [Manual Dialing](
 
 ## Is there an example of a ComputerCraft dialing program?
 Yes, there is a very basic example of a program to dial the Milky Way Stargate [here](https://github.com/Povstalec/StargateJourney-ComputerCraft-Programs).
+There is also a video tutorial which goes through the steps of creating a basic dialing program:
+https://www.youtube.com/watch?v=qNi9NUAmOJM
 > A designated Dialing Computer block is planned for the future for people who don't feel like copying long computer programs just so they can dial.
 
 ## What is the Address of `insert_dimension_name_here`?
