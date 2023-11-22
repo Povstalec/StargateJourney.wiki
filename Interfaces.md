@@ -13,6 +13,10 @@ They also allow the Stargates to be dialed with computers from [ComputerCraft](h
 * Peripheral name: `advanced_crystal_interface`
 * Not yet added
 
+# Interface tutorial
+A very basic tutorial on how to use the Basic Interface can be found here:
+https://www.youtube.com/watch?v=qNi9NUAmOJM
+
 # Interface Commands
 Different commands will be available based on the kind of Interface and the block it's connected to.
 
