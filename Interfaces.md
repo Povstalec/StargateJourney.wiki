@@ -76,7 +76,7 @@ Rotates the Stargate to the desired `symbol` clockwise (will stop if the Basic I
 > Fired whenever a Chevron is engaged
 1. `Chevron Engaged` - `Int` value of the Chevron that was engaged
 2. `Symbol Encoded` - `Int` value of the Symbol that was encoded
-3. `Symbol Encoded` - `Boolean` value whether or not the Chevron was engaged during an incoming Connection
+3. `Incoming` - `Boolean` value whether or not the Chevron was engaged during an incoming Connection
 
 ### `stargate_incoming_wormhole` Dialing Address
 > Fired whenever an incoming Wormhole forms (right as the Kawoosh starts)
