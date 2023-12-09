@@ -33,3 +33,4 @@ Not implemented yet
 ## Creating your own Stargate
 Once you've obtained Naquadah Alloy, you can craft the Classic Stargate Base Block, Classic Stargate Chevron Block and Classic Stargate Ring Block. To create the Classic Stargate, place them down in the following in the following pattern and then right-click on the Base Block to confirm.
 ![2023-10-06_12 23 03](https://github.com/Povstalec/StargateJourney/assets/64008165/8def03b8-a5a8-4648-a269-a3a21a09009b)
+(In case Github is acting up and refusing to display it, [here](https://www.curseforge.com/minecraft/mc-mods/sgjourney/screenshots) is a link to a bunch of images, one of which should be the Classic Stargate and the pattern to build it)
