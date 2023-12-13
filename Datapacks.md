@@ -168,3 +168,41 @@ The structure inside each of the files should look like this:
 	]
 }
 ```
+
+### Creating a custom Solar System for your Dimension(s)
+1. Create a new folder called **solar_system** in `/data/<namespace>/sgjourney`
+2. Create a new .json file with the name of your Solar System (e.g. **terra.json**)
+3. The contents of your .json file should look like this:
+```
+{
+	"name": "solar_system.sgjourney.terra",
+	"symbols": "sgjourney:terra",
+	"symbol_prefix": 1,
+	"extragalactic_address": {"address": [1, 35, 4, 31, 15, 30, 32], "randomizable": true},
+	"point_of_origin": "sgjourney:terra",
+	"dimensions":
+	[
+		"minecraft:overworld",
+		"ad_astra:earth_orbit",
+
+		"ad_astra:moon",
+		"ad_astra:moon_orbit",
+
+		"ad_astra:mars",
+		"ad_astra:mars_orbit",
+
+		"ad_astra:mercury",
+		"ad_astra:mercury_orbit",
+
+		"ad_astra:venus",
+		"ad_astra:venus_orbit"
+	]
+}
+```
+* `name` is the name of the Solar System. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
+* `symbols` refers to the Symbols used by this Solar System.
+* `symbol_prefix` is the first Symbol used when generating an Extragalactic Address in the case that the config is set to generating randomized Addresses. A Prefix Symbol is usually same for the entire Galaxy. (Milky Way Prefix = 1, Pegasus Prefix = 18)
+* `randomizable` controls whether or not the Extragalactic Address of this Solar System can be randomized in the case that the config is set to generating randomized Addresses.
+* `extragalactic_address` is an array consisting of 7 numbers with the lowest allowed value being 1. It represents the Solar System's 8-chevron Address.
+* `point_of_origin` refers to the Point of Origin of the Solar System.
+* `dimensions` is a list of Dimensions in the Solar System. These Dimensions will all share one address.
