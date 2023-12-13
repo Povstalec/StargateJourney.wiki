@@ -19,5 +19,6 @@ Stargate Journey is a Stargate Mod for Minecraft with many additions, such as a 
 # [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
 
 # [Mechanics](https://github.com/Povstalec/StargateJourney/wiki/Mechanics)
+# [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Datapacks)
 
 # [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
