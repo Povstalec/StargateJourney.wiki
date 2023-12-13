@@ -15,9 +15,9 @@ It is very useful to at least understand the basics of Datapacks when trying to 
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbol_sets)
 * [Adding custom Symbol Sets](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbols)
 * [Adding a Dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#adding-a-dimension-to-stargate-network)
-  * Making Stargate Pedestals generate inside a Dimension
-  * Creating a custom Solar System for your Dimension(s)
-  * Creating a custom Galaxy
+  * [Making Stargate Pedestals generate inside a Dimension](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#making-stargate-pedestals-generate-inside-a-dimension)
+  * [Creating a custom Solar System for your Dimension(s)](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-a-custom-solar-system-for-your-dimensions)
+  * [Creating a custom Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-a-custom-galaxy)
 
 ## Creating custom Points of Origin (PoO)
 1. Create a new folder called **point_of_origin** in `/data/<namespace>/sgjourney`
@@ -207,7 +207,7 @@ The structure inside each of the files should look like this:
 * `point_of_origin` refers to the Point of Origin of the Solar System.
 * `dimensions` is a list of Dimensions in the Solar System. These Dimensions will all share one address.
 
-## Creating Custom Galaxies
+## Creating a custom Galaxy
 1. Create a new folder called **galaxy** in `/data/<namespace>/sgjourney`
 2. Create a new .json file with the name of your Galaxy (e.g. **milky_way.json**)
 3. The contents of your .json file should look like this:
