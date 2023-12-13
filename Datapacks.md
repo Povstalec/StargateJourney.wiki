@@ -206,3 +206,50 @@ The structure inside each of the files should look like this:
 * `extragalactic_address` is an array consisting of 7 numbers with the lowest allowed value being 1. It represents the Solar System's 8-chevron Address.
 * `point_of_origin` refers to the Point of Origin of the Solar System.
 * `dimensions` is a list of Dimensions in the Solar System. These Dimensions will all share one address.
+
+## Creating Custom Galaxies
+1. Create a new folder called **galaxy** in `/data/<namespace>/sgjourney`
+2. Create a new .json file with the name of your Galaxy (e.g. **milky_way.json**)
+3. The contents of your .json file should look like this:
+```
+{
+	"name": "galaxy.sgjourney.milky_way",
+	"type": "sgjourney:medium_galaxy",
+	"default_symbols": "sgjourney:milky_way",
+	"solar_systems":
+	[
+		{
+			"solar_system": "sgjourney:terra",
+			"address": {"address": [27, 25, 4, 35, 10, 28], "randomizable": true}
+		},
+		{
+			"solar_system": "sgjourney:abydos",
+			"address": {"address": [26, 6, 14, 31, 11, 29], "randomizable": true}
+		},
+		{
+			"solar_system": "sgjourney:chulak",
+			"address": {"address": [8, 1, 22, 14, 36, 19], "randomizable": true}
+		},
+		{
+			"solar_system": "sgjourney:cavum_tenebrae",
+			"address": {"address": [18, 7, 3, 36, 25, 15], "randomizable": true}
+		},
+		{
+			"solar_system": "sgjourney:nether",
+			"address": {"address": [27, 23, 4, 34, 12, 28], "randomizable": true}
+		},
+		{
+			"solar_system": "sgjourney:end",
+			"address": {"address": [13, 24, 2, 19, 3, 30], "randomizable": true}
+		},
+		{
+			"solar_system": "sgjourney:proxima_centauri",
+			"address": {"address": [26, 20, 4, 36, 9, 27], "randomizable": true}
+		}
+	]
+}
+```
+* `name` is the name of the Galaxy. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
+* `type` currently specifies the [size of the Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#galaxy-size).
+* `default_symbols` refers to the Symbols which are used by randomly generated Solar Systems inside this galaxy.
+* `solar_systems` is a list of Solar Systems you wish to include in the Galaxy. Each Solar System is created with a pair consisting of `solar_system`, which holds the registry name of the system and `address`, which is itself a pair consisting of `address` (an array consisting of 6 numbers, with the lowest allowed value being 1) and * `randomizable`, which controls whether or not the Address of this Solar System can be randomized in the case that the config is set to generating randomized Addresses..
