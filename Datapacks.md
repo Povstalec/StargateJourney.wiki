@@ -15,8 +15,11 @@ It is very useful to at least understand the basics of Datapacks when trying to 
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbol_sets)
 * [Adding custom Symbol Sets](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbols)
 * [Adding a Dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#adding-a-dimension-to-stargate-network)
+  * Making Stargate Pedestals generate inside a Dimension
+  * Creating a custom Solar System for your Dimension(s)
+  * Creating a custom Galaxy
 
-## Creating Custom Points of Origin (PoO)
+## Creating custom Points of Origin (PoO)
 1. Create a new folder called **point_of_origin** in `/data/<namespace>/sgjourney`
 2. Create a new .json file with the name of your PoO (e.g. **terra.json**)
 3. The contents of your .json file should look like this:
@@ -31,7 +34,7 @@ It is very useful to at least understand the basics of Datapacks when trying to 
 * `texture` refers to the texture path. By default, the texture path starts in `assets/<namespace>/textures/symbols`. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
 * `generates_randomly` if set to `true`, any randomly generated Planet/Stargate has a chance of having this Point of Origin.
 
-## Creating Custom Symbol Sets
+## Creating custom Symbol Sets
 1. Create a new folder called **symbol_sets** in `/data/<namespace>/sgjourney`
 2. Create a new .json file with the name of your Symbols (e.g. **milky_way.json**)
 3. The contents of your .json file should look like this:
@@ -84,7 +87,7 @@ It is very useful to at least understand the basics of Datapacks when trying to 
 * `name` is the common name for the Symbol Set. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
 * `textures` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
 
-## Creating Custom Symbols
+## Creating custom Symbols
 1. Create a new folder called **symbols** in `/data/<namespace>/sgjourney`
 2. Create a new .json file with the name of your Symbols (e.g. **tauri.json**)
 3. The contents of your .json file should look like this:
@@ -139,5 +142,29 @@ It is very useful to at least understand the basics of Datapacks when trying to 
 * `textures` refers to the set of symbols these symbols belong to. The symbol set is usually the same for all symbols within a galaxy.
 * `textures` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
 
-## Adding a dimension to Stargate Network
+## Adding a Dimension to Stargate Network
 Stargate Network will automatically add any dimension to a randomly generated Solar System, so there is no need to go out of your way to create a new Solar System for each dimension you wish to play with. However, these dimensions won't have Stargates generated inside them and thus, you will need to bring your own Stargate with you.
+
+### Making Stargate Pedestals generate inside a Dimension
+To make a Stargate Pedestal generate inside your chosen Dimension, you must add ALL of the Biomes that generate in said Dimension to a list of Biomes in which the Stargate Pedestals generate. There are multiple Stargate Pedestal variants and to have them generate, you will need to add one or more of these files inside `/data/sgjourney/tags/worldgen/biome/has_structure/stargate_pedestal`:
+
+* `stargate_pedestal_biomes.json` - The default look of the Stargate Pedestal, made out of stone
+* `stargate_pedestal_badlands_biomes.json` - Stargate Pedestal made out of red sandstone
+* `stargate_pedestal_deep_dark_biomes.json` - Stargate Pedestal made out of deepslate
+* `stargate_pedestal_desert_biomes.json` - Stargate Pedestal made out of sandstone
+* `stargate_pedestal_jungle_biomes.json` - Stargate Pedestal made out of stone with vines hanging on it
+* `stargate_pedestal_mushroom_biomes.json` - Stargate Pedestal made out of mycelium
+* `stargate_pedestal_snow_biomes.json` - Stargate Pedestal made out of stone, snow and ice
+* `stargate_pedestal_chulak_biomes.json` - Stargate Pedestal variation seen on Chulak
+
+The structure inside each of the files should look like this:
+```
+{
+	"replace": false,
+	"values":
+	[
+		"<namespace_1>:name_of_your_biome_1",
+		"<namespace_2>:name_of_your_biome_2"
+	]
+}
+```
