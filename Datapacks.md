@@ -11,6 +11,11 @@ There is a well explained guide on the Minecraft Wiki: https://minecraft.wiki/w/
 # Creating a new Datapack
 It is very useful to at least understand the basics of Datapacks when trying to create one, Minecraft Wiki has a tutorial for that as well: https://minecraft.wiki/w/Tutorials/Creating_a_data_pack
 
+## Example Datapacks
+Some example Datapacks can be found here: https://github.com/Povstalec/StargateJourney-Datapacks  
+> Please note that some of the Datapacks may not be up to date
+
+## Guides
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-points-of-origin-poo)
 * [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbol_sets)
 * [Adding custom Symbol Sets](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbols)
