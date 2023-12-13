@@ -1,0 +1,143 @@
+One of the core features of Stargate Journey is its reliance on [Datapacks](https://minecraft.wiki/w/Data_pack). When used well, Datapacks can serve as powerful tools to customize your gameplay experience. Along with features from Vanilla Minecraft that can be customized through the use of Datapacks, Stargate Journey allows the following to be added:
+* Address Tables
+* [Symbols / Symbol Sets / Points of Origin](https://github.com/Povstalec/StargateJourney/wiki/Stargate#symbols)
+* [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
+* [Galaxies](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
+* Stargate Variants (v0.6.9+)
+
+# Installing an existing Datapack
+There is a well explained guide on the Minecraft Wiki: https://minecraft.wiki/w/Tutorials/Installing_a_data_pack
+
+# Creating a new Datapack
+It is very useful to at least understand the basics of Datapacks when trying to create one, Minecraft Wiki has a tutorial for that as well: https://minecraft.wiki/w/Tutorials/Creating_a_data_pack
+
+* [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-points-of-origin-poo)
+* [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbol_sets)
+* [Adding custom Symbol Sets](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbols)
+* [Adding a Dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#adding-a-dimension-to-stargate-network)
+
+## Creating Custom Points of Origin (PoO)
+1. Create a new folder called **point_of_origin** in `/data/<namespace>/sgjourney`
+2. Create a new .json file with the name of your PoO (e.g. **terra.json**)
+3. The contents of your .json file should look like this:
+```
+{
+	"name": "point_of_origin.sgjourney.abydos",
+	"texture": "sgjourney:milky_way/points_of_origin/abydos.png",
+	"generates_randomly": false
+}
+```
+* `name` is the name of the Point of Origin. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
+* `texture` refers to the texture path. By default, the texture path starts in `assets/<namespace>/textures/symbols`. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
+* `generates_randomly` if set to `true`, any randomly generated Planet/Stargate has a chance of having this Point of Origin.
+
+## Creating Custom Symbol Sets
+1. Create a new folder called **symbol_sets** in `/data/<namespace>/sgjourney`
+2. Create a new .json file with the name of your Symbols (e.g. **milky_way.json**)
+3. The contents of your .json file should look like this:
+```
+{
+	"name": "symbol_set.sgjourney.milky_way",
+	"textures":
+	[
+		"sgjourney:milky_way/crater.png",
+		"sgjourney:milky_way/virgo.png",
+		"sgjourney:milky_way/bootes.png",
+		"sgjourney:milky_way/centaurus.png",
+		"sgjourney:milky_way/libra.png",
+		"sgjourney:milky_way/serpens_caput.png",
+		"sgjourney:milky_way/norma.png",
+		"sgjourney:milky_way/scorpio.png",
+		"sgjourney:milky_way/cra.png",
+		"sgjourney:milky_way/scutum.png",
+		"sgjourney:milky_way/sagittarius.png",
+		"sgjourney:milky_way/aquila.png",
+		"sgjourney:milky_way/mic.png",
+		"sgjourney:milky_way/capricorn.png",
+		"sgjourney:milky_way/pisces_austrinus.png",
+		"sgjourney:milky_way/equuleus.png",
+		"sgjourney:milky_way/aquarius.png",
+		"sgjourney:milky_way/pegasus.png",
+		"sgjourney:milky_way/sculptor.png",
+		"sgjourney:milky_way/pisces.png",
+		"sgjourney:milky_way/andromeda.png",
+		"sgjourney:milky_way/triangulum.png",
+		"sgjourney:milky_way/aries.png",
+		"sgjourney:milky_way/perseus.png",
+		"sgjourney:milky_way/cetus.png",
+		"sgjourney:milky_way/taurus.png",
+		"sgjourney:milky_way/auriga.png",
+		"sgjourney:milky_way/eridanus.png",
+		"sgjourney:milky_way/orion.png",
+		"sgjourney:milky_way/canis_minor.png",
+		"sgjourney:milky_way/monoceros.png",
+		"sgjourney:milky_way/gemini.png",
+		"sgjourney:milky_way/hydra.png",
+		"sgjourney:milky_way/lynx.png",
+		"sgjourney:milky_way/cancer.png",
+		"sgjourney:milky_way/sextans.png",
+		"sgjourney:milky_way/leo_minor.png",
+		"sgjourney:milky_way/leo.png"
+	]
+}
+```
+* `name` is the common name for the Symbol Set. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
+* `textures` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
+
+## Creating Custom Symbols
+1. Create a new folder called **symbols** in `/data/<namespace>/sgjourney`
+2. Create a new .json file with the name of your Symbols (e.g. **tauri.json**)
+3. The contents of your .json file should look like this:
+```
+{
+	"name": "symbols.sgjourney.tauri",
+	"symbol_set": "sgjourney:milky_way",
+	"textures":
+	[
+		"sgjourney:milky_way/tauri/crater.png",
+		"sgjourney:milky_way/tauri/virgo.png",
+		"sgjourney:milky_way/tauri/bootes.png",
+		"sgjourney:milky_way/tauri/centaurus.png",
+		"sgjourney:milky_way/tauri/libra.png",
+		"sgjourney:milky_way/tauri/serpens_caput.png",
+		"sgjourney:milky_way/tauri/norma.png",
+		"sgjourney:milky_way/tauri/scorpio.png",
+		"sgjourney:milky_way/tauri/cra.png",
+		"sgjourney:milky_way/tauri/scutum.png",
+		"sgjourney:milky_way/tauri/sagittarius.png",
+		"sgjourney:milky_way/tauri/aquila.png",
+		"sgjourney:milky_way/tauri/mic.png",
+		"sgjourney:milky_way/tauri/capricorn.png",
+		"sgjourney:milky_way/tauri/pisces_austrinus.png",
+		"sgjourney:milky_way/tauri/equuleus.png",
+		"sgjourney:milky_way/tauri/aquarius.png",
+		"sgjourney:milky_way/tauri/pegasus.png",
+		"sgjourney:milky_way/tauri/sculptor.png",
+		"sgjourney:milky_way/tauri/pisces.png",
+		"sgjourney:milky_way/tauri/andromeda.png",
+		"sgjourney:milky_way/tauri/triangulum.png",
+		"sgjourney:milky_way/tauri/aries.png",
+		"sgjourney:milky_way/tauri/perseus.png",
+		"sgjourney:milky_way/tauri/cetus.png",
+		"sgjourney:milky_way/tauri/taurus.png",
+		"sgjourney:milky_way/tauri/auriga.png",
+		"sgjourney:milky_way/tauri/eridanus.png",
+		"sgjourney:milky_way/tauri/orion.png",
+		"sgjourney:milky_way/tauri/canis_minor.png",
+		"sgjourney:milky_way/tauri/monoceros.png",
+		"sgjourney:milky_way/tauri/gemini.png",
+		"sgjourney:milky_way/tauri/hydra.png",
+		"sgjourney:milky_way/tauri/lynx.png",
+		"sgjourney:milky_way/tauri/cancer.png",
+		"sgjourney:milky_way/tauri/sextans.png",
+		"sgjourney:milky_way/tauri/leo_minor.png",
+		"sgjourney:milky_way/tauri/leo.png"
+	]
+}
+```
+* `name` is the common name for the Symbols. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
+* `textures` refers to the set of symbols these symbols belong to. The symbol set is usually the same for all symbols within a galaxy.
+* `textures` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
+
+## Adding a dimension to Stargate Network
+Stargate Network will automatically add any dimension to a randomly generated Solar System, so there is no need to go out of your way to create a new Solar System for each dimension you wish to play with. However, these dimensions won't have Stargates generated inside them and thus, you will need to bring your own Stargate with you.
