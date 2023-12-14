@@ -19,6 +19,7 @@ A fully functional example Datapack that adds new Point of Origin, Symbols, Symb
 > Note that the Datapack was made for Minecraft version 1.20.1, sgjourney version 0.6.8 and it is not guaranteed it will work with other versions
 
 ## Textures
+*!!!IMPORTANT!!!*  
 Please note that Datapacks alone CAN'T load textures. If at any point you are adding textures to your Datapack (for example, when adding new Symbols), the textures cannot be added to the Datapack folder itself, but rather must be added to a separate Resourcepack, which you can then use on your client, or upload it to Server resources which will distribute it to other clients automatically.
 
 ## Guides
