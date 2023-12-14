@@ -15,7 +15,7 @@ It is very useful to at least understand the basics of Datapacks when trying to 
 Some example Datapacks can be found here: https://github.com/Povstalec/StargateJourney-Datapacks  
 > Please note that some of the Datapacks may not be up to date  
 
-A fully functional example Datapack that adds new Point of Origin, Symbols, Symbol Set, Solar System, Galaxy and Dimension can be found [here](https://github.com/Povstalec/StargateJourney-Datapacks/tree/main/Stargate%20Journey%20Example%20Dimension/Example%20Datapack)
+A fully functional example Datapack that adds new Point of Origin, Symbols, Symbol Set, Solar System, Galaxy and Dimension can be found [here](https://github.com/Povstalec/StargateJourney-Datapacks/tree/main/Stargate%20Journey%20Example%20Dimension/Example%20Datapack) and the Resourcepack to go along with the Datapack can be found [here](https://github.com/Povstalec/StargateJourney-Datapacks/tree/main/Stargate%20Journey%20Example%20Dimension/Example%20Resource%20Pack).
 > Note that the Datapack was made for Minecraft version 1.20.1, sgjourney version 0.6.8 and it is not guaranteed it will work with other versions
 
 ## Textures
