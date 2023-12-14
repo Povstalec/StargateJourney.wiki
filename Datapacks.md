@@ -13,7 +13,10 @@ It is very useful to at least understand the basics of Datapacks when trying to 
 
 ## Example Datapacks
 Some example Datapacks can be found here: https://github.com/Povstalec/StargateJourney-Datapacks  
-> Please note that some of the Datapacks may not be up to date
+> Please note that some of the Datapacks may not be up to date  
+
+A fully functional example Datapack that adds new Point of Origin, Symbols, Symbol Set, Solar System, Galaxy and Dimension can be found [here](https://github.com/Povstalec/StargateJourney-Datapacks/tree/main/Stargate%20Journey%20Example%20Dimension/Example%20Datapack)
+> Note that the Datapack was made for Minecraft version 1.20.1, sgjourney version 0.6.8 and it is not guaranteed it will work with other versions
 
 ## Guides
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-points-of-origin-poo)
