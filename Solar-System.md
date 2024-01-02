@@ -42,6 +42,14 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Extragalactic Address: -1-8-2-22-14-36-19-
 * [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#milky-way) Address: -8-1-22-14-36-19-
 
+## Cavum Tenebrae
+* Galaxy: [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#milky-way)
+* Dimension: sgjourney:cavum_tenebrae
+* Point of Origin: Dark Star
+* Symols: Milky Way
+* Extragalactic Address: -1-34-12-18-7-31-6-
+* [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#milky-way) Address: -18-7-3-36-25-15-
+
 ## Lantea
 * Galaxy: [Pegasus](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#pegasus)
 * Dimension: sgjourney:lantea
