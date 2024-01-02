@@ -83,6 +83,13 @@ Stargate Network has gone through multiple versions, each with slightly differen
 
 ### Version 5
 * **First used in:** `Stargate Journey 0.6.6`
-* **Last used in:** Still used as of the newest version (Stargate Journey 0.6.7)
 * Changes:
 > * Dialed Stargates now lock Chevrons one by one until a wormhole is formed
+
+### Version 6
+
+### Version 7
+* **First used in:** `Stargate Journey 0.6.10`
+* **Last used in:** Still used as of the newest version (Stargate Journey 0.6.10)
+* Changes:
+> * Changed Extragalactic Addresses of Abydos and Chulak
