@@ -33,6 +33,9 @@ Galaxy Size dictates the Size of the Galaxy and by extension, the maximum number
 ### [Chulak](https://github.com/Povstalec/StargateJourney/wiki/Solar-System#chulak)
 * Address: -8-1-22-14-36-19-
 
+### [Cavum Tenebrae](https://github.com/Povstalec/StargateJourney/wiki/Solar-System#cavum-tenebrae)
+* Address: -18-7-3-36-25-15-
+
 # Pegasus
 * [Type: ](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#galaxy-size) `Dwarf Galaxy`
 ## Solar Systems
