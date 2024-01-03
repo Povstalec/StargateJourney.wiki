@@ -3,15 +3,15 @@ They also allow the Stargates to be dialed with computers from [ComputerCraft](h
 
 # Basic Interface
 * Peripheral name: `basic_interface`
-* Can interface with Universe Stargate, Milky Way Stargate, Pegasus Stargate and Tollan Stargate
+* Can interface with Milky Way Stargate
 
 # Crystal Interface
 * Peripheral name: `crystal_interface`
-* Can interface with Universe Stargate, Milky Way Stargate and Pegasus Stargate
+* Can interface with Universe Stargate, Milky Way Stargate, Pegasus Stargate and Tollan Stargate
 
 # Advanced Crystal Interface
 * Peripheral name: `advanced_crystal_interface`
-* Not yet added
+* Can interface with Universe Stargate, Milky Way Stargate, Pegasus Stargate and Tollan Stargate
 
 # Interface tutorial
 A very basic tutorial on how to use the Basic Interface can be found here:
