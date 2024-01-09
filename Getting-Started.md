@@ -29,9 +29,12 @@ You will need to explore the planet a bit before you can get back. Around the de
 > Do note that while most of the Dimensions do have Addresses, not all of them have a Stargate. You'll have to bring your own Stargate there.
 
 ## Obtaining Liquid Naquadah
-To obtain Liquid Naquadah you must craft the Naquadah Liquidizer. Once crafted, if you insert Raw Naquadah and Lava inside, it will produce Liquid Naquadah.
+To obtain Liquid Naquadah, you must craft the Naquadah Liquidizer. Once crafted, if you insert Raw Naquadah and Lava inside, it will produce Liquid Naquadah.
+
+## Obtaining Liquid Naquadah
+To obtain Crystals, you must first craft the Crystallizer. Once crafted, it will allow you to create Crystals by combining a Crystal Base with different materials and depleting some Liquid Naquadah in the process.
 
 ## Creating your own Stargate
-Once you've obtained Naquadah Alloy, you can craft the Classic Stargate Base Block, Classic Stargate Chevron Block and Classic Stargate Ring Block. To create the Classic Stargate, place them down in the following in the following pattern and then right-click on the Base Block to confirm.
+Once you've obtained Naquadah Alloy, Weapons Grade Naquadah and Crystals, you can craft the Classic Stargate Base Block, Classic Stargate Chevron Block and Classic Stargate Ring Block. To create the Classic Stargate, place them down in the following in the following pattern and then right-click on the Base Block to confirm.
 ![2023-10-06_12 23 03](https://github.com/Povstalec/StargateJourney/assets/64008165/8def03b8-a5a8-4648-a269-a3a21a09009b)
 (In case Github is acting up and refusing to display it, [here](https://www.curseforge.com/minecraft/mc-mods/sgjourney/screenshots) is a link to a bunch of images, one of which should be the Classic Stargate and the pattern to build it)
