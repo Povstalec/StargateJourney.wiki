@@ -4,10 +4,10 @@
 Code contributions, Tollan Stargate design
 
 ### Otwnt
-Stargate Pedestals, Jaffa House
+Stargate Pedestals designs, Jaffa House design
 
 ### Kranyolsu
-Stargate Pedestals
+Stargate Pedestal designs
 
 ### tehgreatdoge
 Code contributions
