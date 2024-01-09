@@ -6,20 +6,20 @@ Welcome to the Stargate Journey wiki!
 Stargate Journey is a Stargate Mod for Minecraft with many additions, such as a [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network) system which aims to resemble the Stargate Network from the [Stargate franchize](https://en.wikipedia.org/wiki/Stargate) and Planets which you can explore.
 (Honestly, they are pretty empty now...)
 
-# [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started)
+# I'm new the mod
+If you are new to the mod, it is highly recommended you check out the [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started) page, the [Mechanics](https://github.com/Povstalec/StargateJourney/wiki/Mechanics) page, which explains new mechanics added by the mod and also the [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides) page.
 
-# [Frequently Asked Questions (FAQ)](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-(FAQ))
+# I have a question about the mod
+Visit [Frequently Asked Questions (FAQ)](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-(FAQ)) and if your question is not answered there, feel free to go and ask on the Discord.
 
-# [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting)
+# I'm having trouble with the mod not working properly
+Check [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting) to see if there are any issues similar to the one you have. If not or if no solution is working, you can ask on the Discord.
+
+# Is this mod Datapack compatible?
+Yes, in fact it allows you to change many of its aspects with the use of Datapacks, for instance adding new Galaxies or even custom Stargate variants. For more info, check out the [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Datapacks) page.
 
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
 
-# [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
-
-# [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
-
-# [Mechanics](https://github.com/Povstalec/StargateJourney/wiki/Mechanics)
-
-# [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Datapacks)
+# [List of Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
 
 # [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
