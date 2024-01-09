@@ -1,15 +1,17 @@
-# [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started)
+# Important Pages
 
-# [Frequently Asked Questions (FAQ)](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-(FAQ))
+* [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started)
 
-# [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
+* [Frequently Asked Questions (FAQ)](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-(FAQ))
 
-# [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting)
+* [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
 
-# [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
+* [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting)
 
-# [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
+* [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
 
-# [Mechanics](https://github.com/Povstalec/StargateJourney/wiki/Mechanics)
+* [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
 
-# [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
+* [Mechanics](https://github.com/Povstalec/StargateJourney/wiki/Mechanics)
+
+* [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
