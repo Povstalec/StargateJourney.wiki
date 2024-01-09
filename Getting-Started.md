@@ -1,8 +1,9 @@
 Though still unfinished, Stargate Journey aims to replicate the exploration aspect of the Stargate Franchise. That is the main reason why you won't immediately be able to create Stargates right from the start and instead, will have to find them and learn to make your own Stargates along the way.
 
 # Survival guide
-## Finding the Stargate
 > Applies to version 0.6.13 and under, progression system will change in future versions
+
+## Finding the Stargate
 1. Find a Goa'uld Temple
 2. Inside the Goa'uld Temple there will be a room which houses a Golden Idol, take it
 3. Use the Golden Idol to craft an Archeology Table
@@ -28,7 +29,7 @@ You will need to explore the planet a bit before you can get back. Around the de
 > Do note that while most of the Dimensions do have Addresses, not all of them have a Stargate. You'll have to bring your own Stargate there.
 
 ## Obtaining Liquid Naquadah
-Not implemented yet
+To obtain Liquid Naquadah you must craft the Naquadah Liquidizer. Once crafted, if you insert Raw Naquadah and Lava inside, it will produce Liquid Naquadah.
 
 ## Creating your own Stargate
 Once you've obtained Naquadah Alloy, you can craft the Classic Stargate Base Block, Classic Stargate Chevron Block and Classic Stargate Ring Block. To create the Classic Stargate, place them down in the following in the following pattern and then right-click on the Base Block to confirm.
