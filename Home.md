@@ -22,4 +22,5 @@ Yes, in fact it allows you to change many of its aspects with the use of Datapac
 
 # [List of Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
 
-# [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
+# Credits with all the cool people who helped with this mod
+[Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
