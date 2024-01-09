@@ -1,13 +1,8 @@
 Though still unfinished, Stargate Journey aims to replicate the exploration aspect of the Stargate Franchise. That is the main reason why you won't immediately be able to create Stargates right from the start and instead, will have to find them and learn to make your own along the way.
 
-* How does the mod work?
-* Survival guide
-
-# How does the mod work?
-
 # Survival guide
 ## Finding the Stargate
-> Applies to version 0.6.7 and under, progression system will change in future versions
+> Applies to version 0.6.13 and under, progression system will change in future versions
 1. Find a Goa'uld Temple
 2. Inside the Goa'uld Temple there will be a room which houses a Golden Idol, take it
 3. Use the Golden Idol to craft an Archeology Table
