@@ -31,7 +31,7 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Dimension: sgjourney:abydos
 * Point of Origin: Abydos
 * Symols: Milky Way
-* Extragalactic Address: -1-26-6-14-31-11-29-
+* Extragalactic Address: -1-17-2-34-26-9-33-
 * [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#milky-way) Address: -26-6-14-31-11-29-
 
 ## Chulak
@@ -39,7 +39,7 @@ In Stargate Journey, Solar Systems are collections of Planets(Dimensions) which 
 * Dimension: sgjourney:chulak
 * Point of Origin: Apophis
 * Symols: Milky Way
-* Extragalactic Address: -1-8-2-22-14-36-19-
+* Extragalactic Address: -1-9-14-21-17-3-29-
 * [Milky Way](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#milky-way) Address: -8-1-22-14-36-19-
 
 ## Cavum Tenebrae
