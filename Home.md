@@ -18,6 +18,9 @@ Check [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubl
 # Is this mod Datapack compatible?
 Yes, in fact it allows you to change many of its aspects with the use of Datapacks, for instance adding new Galaxies or even custom Stargate variants. For more info, check out the [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Datapacks) page.
 
+# [Community Creations](https://github.com/Povstalec/StargateJourney/wiki/Community-Creations)
+Check out the cool stuff other people made
+
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
 
 # [List of Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
