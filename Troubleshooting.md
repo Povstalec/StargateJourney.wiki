@@ -10,7 +10,7 @@ If you're on version below 0.6.0
 
 If you're on version 0.6.0 and above
 * Use the `/sgjourney stargateNetwork forceStellarUpdate`
-> As of 0.6.6 this command can no longer be used in Survival
+> As of 0.6.6 this command can no longer be used in Survival  
 If you can't use the command:
 1. Go to your `saves/<world name here>/data` folder
 2. Delete `sgjourney-stargate_network.dat`
