@@ -24,8 +24,9 @@ These are the functions every Interface has available at all times
 * `getEnergy()`
 Returns the energy stored within the Interface
 * `getEnergyTarget()`
-Returns the current Energy Target
-* `setEnergyTarget()`
+Returns the current [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target)
+* `setEnergyTarget(long targetEnergy)`
+Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target) to the amount specified by `targetEnergy`
 
 # Basic Interface
 * Peripheral name: `basic_interface`
