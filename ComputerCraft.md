@@ -27,73 +27,111 @@ These are the functions every Interface has available at all times
 
 ### Type Availability
 Different Interface types may have access to different functions. To make it easier to tell which Interface types can access a function, each function will be marked with corresponding Interfaces (B = Basic Interface, C = Crystal Interface, A = Advanced Crystal Interface).  
-For example, a function that can only be used by the Crystal Interface and Advanced Interface will be marked as [-CA], while a function that can be used by all 3 Interfaces will be marked as [BCA]
+For example, a function that can only be used by the Crystal Interface and Advanced Interface will be marked as **[-CA]**, while a function that can be used by all 3 Interfaces will be marked as **[BCA]**
 
-* `getEnergy()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `getEnergy()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the energy stored within the Interface
 
-* `getEnergyTarget()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `getEnergyTarget()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the current [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target)
 
-* `setEnergyTarget(long targetEnergy)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `setEnergyTarget(long targetEnergy)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target) to the amount specified by `targetEnergy`
 
-* `addressToString(int[] address)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `addressToString(int[] address)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Converts the array specified by `address` to a form used elsewhere in the mod (e.g. -26-6-14-31-11-29-)
 
 
 
 ## Interface Functions (Connected to a Stargate)
 
-* `disconnectStargate()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `disconnectStargate()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 If the Stargate is connected, the command disconnects it. If it isn't connected, the Stargate will be reset.
 
-* `getChevronsEngaged()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `getChevronsEngaged()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the number of chevrons that have been engaged.
 
 * `getOpenTime()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the number of Ticks the Stargate has been active for, returns 0 if it's inactive.
 
-* `getStargateEnergy()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `getStargateEnergy()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the energy (in FE) the Stargate has stored.
 
-* `isStargateConnected()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `isStargateConnected()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns true if the Stargate is currently connected, otherwise returns false.
 
 
 
 ## Connected to a Universe Stargate
 
-* `engageSymbol()` [[-CA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Directly encodes the symbol specified in function argument.
+* `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Directly encodes the symbol specified by `symbol`.
 
 
 
 ## Connected to a Milky Way Stargate
 
-* `endRotation()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-If the Stargate is rotating, it will stop.
-
-* `getRotation()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Returns current rotation in degrees.
-
-* `getCurrentSymbol()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Returns the current symbol.
-
-* `isCurrentSymbol(int symbol)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Returns true if the current Symbol is the same as `symbol`.
-
-* `openChevron()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Raises the chevron, if it can be raised (can't be raised if it's already raised or if the current Symbol has already been encoded).
-
-* `closeChevron()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Lowers the chevron, if it can be lowered (can't be lowered, it it's not raised).
-
-* `rotateAntiClockwise(int symbol)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `rotateAntiClockwise(int symbol)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Rotates the Stargate to the desired `symbol` anti-clockwise (will stop if the Basic Interface is destroyed). Will rotate indefinitely if `symbol` is -1.
 
-* `rotateClockwise(int symbol)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `rotateClockwise(int symbol)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Rotates the Stargate to the desired `symbol` clockwise (will stop if the Basic Interface is destroyed). Will rotate indefinitely if `symbol` is -1.
+
+* `endRotation()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+If the Stargate is rotating, it will stop (producing a stop sound).
+
+* `getRotation()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Returns current rotation in degrees.
+
+* `getCurrentSymbol()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Returns the current symbol.
+
+* `isCurrentSymbol(int symbol)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Returns true if the current Symbol is the same as `symbol`.
+
+* `openChevron()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Opens the chevron if it can be opened (can't be opened if it's already opened or if the current Symbol has already been encoded).
+
+* `closeChevron()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Closes the chevron if it can be closed (can't be closed if it's not open).
+
+* `encodeChevron()` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Encodes current symbol if the chevron is open without closing the chevron (Primary chevron can't be encoded).
+
+* `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Directly encodes the symbol specified by `symbol`.
+
+
+
+## Connected to a Pegasus Stargate
+
+* `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Directly encodes the symbol specified by `symbol`.
+
+* `dynamicSymbols(boolean useDynamicSymbols)` [**[--A]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Either enables or disables the ability of the Pegasus Stargate to use symbols dynamically based on where they are placed, or always keep the same symbols.
+
+* `overrideSymbols(String symbols)` [**[--A]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Will set the symbols the Pegasus Stargate uses to those specified by `symbols`.  
+(NOTE: These symbols will be reset once the Pegasus Stargate is loaded unless dynamicSymbols is set to false)
+
+* `overridePointOfOrigin(String pointOfOrigin)` [**[--A]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Will set the point of origin the Pegasus Stargate uses to those specified by `pointOfOrigin`.  
+(NOTE: This point of origin will be reset once the Pegasus Stargate is loaded unless dynamicSymbols is set to false)
+
+
+
+## Connected to a Tollan Stargate
+
+* `engageSymbol(int symbol)` [[-CA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Directly encodes the symbol specified by `symbol`.
+
+
+
+## Connected to a Classic Stargate
+
+* `engageSymbol(int symbol)` [[-CA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Directly encodes the symbol specified by `symbol`.
 
 
 
