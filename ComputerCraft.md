@@ -171,6 +171,7 @@ Will set the point of origin the Pegasus Stargate uses to those specified by `po
 ### `stargate_disconnected` Feedback Code
 > Fired whenever a Connection is ended
 1. `Feedback Code` - `Int` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended
+2. `Feedback Message` - `String` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended (Only returned by Crystal Interface and Advanced Crystal Interface)
 
 ### `stargate_deconstructing_entity` Traveler Type, Display Name, UUID, Disintegrated
 > Fired whenever an Entity enters the Wormhole
@@ -186,7 +187,6 @@ Will set the point of origin the Pegasus Stargate uses to those specified by `po
 3. `UUID` - `String` UUID of the deconstructed Entity
 
 ### `stargate_reset` Traveler Type, Display Name, UUID
-> Fired whenever a Stargate resets (v0.6.20+)
-1. `Traveler Type` - `String` type of the deconstructed Entity (e.g., "minecraft:pig")
-2. `Display Name` - `String` name of the deconstructed Entity, can be a Player name, Nametag name or a default Mob name
-3. `UUID` - `String` UUID of the deconstructed Entity
+> Fired whenever a Stargate resets
+1. `Feedback Code` - `Int` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended
+2. `Feedback Message` - `String` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended (Only returned by Crystal Interface and Advanced Crystal Interface)
