@@ -168,7 +168,7 @@ Will set the point of origin the Pegasus Stargate uses to those specified by `po
 > Fired whenever an outgoing Wormhole forms (right as the Kawoosh starts)
 1. `Dialed Address` - `Int` array of the address the Stargate is dialing to
 
-### `stargate_disconnected` Feedback Code
+### `stargate_disconnected` Feedback Code, Feedback Message
 > Fired whenever a Connection is ended
 1. `Feedback Code` - `Int` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended
 2. `Feedback Message` - `String` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended (Only returned by Crystal Interface and Advanced Crystal Interface)
@@ -186,7 +186,7 @@ Will set the point of origin the Pegasus Stargate uses to those specified by `po
 2. `Display Name` - `String` name of the deconstructed Entity, can be a Player name, Nametag name or a default Mob name
 3. `UUID` - `String` UUID of the deconstructed Entity
 
-### `stargate_reset` Traveler Type, Display Name, UUID
+### `stargate_reset` Feedback Code, Feedback Message
 > Fired whenever a Stargate resets
 1. `Feedback Code` - `Int` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended
 2. `Feedback Message` - `String` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended (Only returned by Crystal Interface and Advanced Crystal Interface)
