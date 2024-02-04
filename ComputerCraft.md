@@ -62,40 +62,42 @@ Returns true if the Stargate is currently connected, otherwise returns false.
 
 
 
-### Connected to a Universe Stargate
+## Connected to a Universe Stargate
 
 * `engageSymbol()` [[-CA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Directly encodes the symbol specified in function argument.
 
 
 
-### Connected to a Milky Way Stargate
+## Connected to a Milky Way Stargate
 
-* `endRotation()` 
+* `endRotation()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 If the Stargate is rotating, it will stop.
 
-* `getRotation()` 
+* `getRotation()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns current rotation in degrees.
 
-* `getCurrentSymbol()` 
+* `getCurrentSymbol()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the current symbol.
 
-* `isCurrentSymbol(int symbol)` 
+* `isCurrentSymbol(int symbol)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns true if the current Symbol is the same as `symbol`.
 
-* `lowerChevron()` 
-Lowers the chevron, if it can be lowered (can't be lowered, it it's not raised).
-
-* `raiseChevron()` 
+* `openChevron()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Raises the chevron, if it can be raised (can't be raised if it's already raised or if the current Symbol has already been encoded).
 
-* `rotateAntiClockwise(int symbol)` 
+* `closeChevron()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Lowers the chevron, if it can be lowered (can't be lowered, it it's not raised).
+
+* `rotateAntiClockwise(int symbol)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Rotates the Stargate to the desired `symbol` anti-clockwise (will stop if the Basic Interface is destroyed). Will rotate indefinitely if `symbol` is -1.
 
-* `rotateClockwise(int symbol)` 
+* `rotateClockwise(int symbol)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Rotates the Stargate to the desired `symbol` clockwise (will stop if the Basic Interface is destroyed). Will rotate indefinitely if `symbol` is -1.
 
-## Events
+
+
+# Events
 ### `stargate_chevron_engaged` Chevron Engaged, Symbol Encoded, Incoming
 > Fired whenever a Chevron is engaged
 1. `Chevron Engaged` - `Int` value of the Chevron that was engaged
