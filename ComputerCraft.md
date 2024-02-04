@@ -41,6 +41,8 @@ Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/Compu
 * `addressToString(int[] address)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Converts the array specified by `address` to a form used elsewhere in the mod (e.g. -26-6-14-31-11-29-)
 
+
+
 ## Interface Functions (Connected to a Stargate)
 
 * `disconnectStargate()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
@@ -58,12 +60,16 @@ Returns the energy (in FE) the Stargate has stored.
 * `isStargateConnected()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns true if the Stargate is currently connected, otherwise returns false.
 
-### Universe / Pegasus / Tollan Stargate Commands
 
-* `engageSymbol()`
+
+### Connected to a Universe Stargate
+
+* `engageSymbol()` [[-CA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Directly encodes the symbol specified in function argument.
 
-### Milky Way Stargate Exclusive Commands
+
+
+### Connected to a Milky Way Stargate
 
 * `endRotation()` 
 If the Stargate is rotating, it will stop.
