@@ -1,5 +1,31 @@
-Interfaces are blocks through which you can send energy to Stargates.
-They also allow the Stargates to be dialed with computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked).
+Technology from Stargate Journey (mainly Stargates) can be controlled with computers from [ComputerCraft](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked). This is achieved through the use of Interfaces, which, as the name suggests, interface with alien technology and enable you to control it.
+
+## Interfaces
+Interfaces are used not only for control, but also for powering the technology they're connected to.  
+At first, your control over the alien technology will be fairly limited, but as you upgrade to better Interfaces, you will also gain more control.   
+
+### Energy Target
+Due to the incredibly high energy capacity some alien technology has, the Interfaces will by default only push energy into it up until a targeted level of energy is reached within the technology.  
+
+For example: The Stargate can hold several billion FE units, however, by default, the Interface will stop pushing energy inside it once it reaches 200 000 FE (even though the Stargate is nowhere near full capacity) in order to not prevent the Stargate from draining all of your energy early on.
+
+### Interface Types
+Currently there are 3 types of Interfaces:
+- Basic Interface (Peripheral name: `basic_interface`)
+- Crystal Interface (Peripheral name: `crystal_interface`)
+- Advanced Crystal Interface (Peripheral name: `advanced_crystal_interface`)
+
+# Interface Functions
+The available Interface Functions will be different based on what they are connected to (If they aren't connected to anything, only the most basic functions will be available)
+
+## General Interface Functions
+These are the functions every Interface has available at all times
+
+* `getEnergy()`
+Returns the energy stored within the Interface
+* `getEnergyTarget()`
+Returns the current Energy Target
+* `setEnergyTarget()`
 
 # Basic Interface
 * Peripheral name: `basic_interface`
