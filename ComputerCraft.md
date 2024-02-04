@@ -36,29 +36,26 @@ Returns the energy stored within the Interface
 Returns the current [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target)
 
 * `setEnergyTarget(long targetEnergy)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target) to the amount specified by `targetEnergy` [BCA](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)
+Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target) to the amount specified by `targetEnergy`
 
 * `addressToString(int[] address)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Converts the array specified by `address` to a form used elsewhere in the mod (e.g. -26-6-14-31-11-29-)
 
 ## Interface Functions (Connected to a Stargate)
 
-
-## Stargate Exclusive Commands
-
-* `disconnectStargate()`  
+* `disconnectStargate()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 If the Stargate is connected, the command disconnects it. If it isn't connected, the Stargate will be reset.
 
-* `getChevronsEngaged()`  
+* `getChevronsEngaged()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the number of chevrons that have been engaged.
 
-* `getOpenTime()`  
+* `getOpenTime()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the number of Ticks the Stargate has been active for, returns 0 if it's inactive.
 
-* `getStargateEnergy()`  
+* `getStargateEnergy()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the energy (in FE) the Stargate has stored.
 
-* `isStargateConnected()`  
+* `isStargateConnected()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns true if the Stargate is currently connected, otherwise returns false.
 
 ### Universe / Pegasus / Tollan Stargate Commands
