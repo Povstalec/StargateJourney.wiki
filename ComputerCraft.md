@@ -102,3 +102,9 @@ Rotates the Stargate to the desired `symbol` clockwise (will stop if the Basic I
 1. `Traveler Type` - `String` type of the deconstructed Entity (e.g., "minecraft:pig")
 2. `Display Name` - `String` name of the deconstructed Entity, can be a Player name, Nametag name or a default Mob name
 3. `UUID` - `String` UUID of the deconstructed Entity
+
+### `stargate_reset` Traveler Type, Display Name, UUID
+> Fired whenever a Stargate resets (v0.6.20+)
+1. `Traveler Type` - `String` type of the deconstructed Entity (e.g., "minecraft:pig")
+2. `Display Name` - `String` name of the deconstructed Entity, can be a Player name, Nametag name or a default Mob name
+3. `UUID` - `String` UUID of the deconstructed Entity
