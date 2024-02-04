@@ -15,56 +15,47 @@ Currently there are 3 types of Interfaces:
 - Crystal Interface (Peripheral name: `crystal_interface`)
 - Advanced Crystal Interface (Peripheral name: `advanced_crystal_interface`)
 
+### Interface tutorial
+A very basic tutorial on how to use the Basic Interface can be found here:
+https://www.youtube.com/watch?v=qNi9NUAmOJM
+
 # Interface Functions
 The available Interface Functions will be different based on what they are connected to (If they aren't connected to anything, only the most basic functions will be available)
 
 ## General Interface Functions
 These are the functions every Interface has available at all times
 
-* `getEnergy()`
+### Type Availability
+Different Interface types may have access to different functions. To make it easier to tell which Interface types can access a function, each function will be marked with corresponding Interfaces (B = Basic Interface, C = Crystal Interface, A = Advanced Crystal Interface).  
+For example, a function that can only be used by the Crystal Interface and Advanced Interface will be marked as [-CA], while a function that can be used by all 3 Interfaces will be marked as [BCA]
+
+* `getEnergy()`  
 Returns the energy stored within the Interface
-* `getEnergyTarget()`
+* `getEnergyTarget()`  
 Returns the current [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target)
-* `setEnergyTarget(long targetEnergy)`
+* `setEnergyTarget(long targetEnergy)`  
 Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target) to the amount specified by `targetEnergy`
+* `addressToString(int[] address)`  
+Converts the array specified by `address` to a form used elsewhere in the mod (e.g. -26-6-14-31-11-29-)
 
-# Basic Interface
-* Peripheral name: `basic_interface`
-* Can interface with Milky Way Stargate
+## Interface Functions (Connected to a Stargate)
 
-# Crystal Interface
-* Peripheral name: `crystal_interface`
-* Can interface with Universe Stargate, Milky Way Stargate, Pegasus Stargate and Tollan Stargate
-
-# Advanced Crystal Interface
-* Peripheral name: `advanced_crystal_interface`
-* Can interface with Universe Stargate, Milky Way Stargate, Pegasus Stargate and Tollan Stargate
-
-# Interface tutorial
-A very basic tutorial on how to use the Basic Interface can be found here:
-https://www.youtube.com/watch?v=qNi9NUAmOJM
-
-# Interface Commands
-Different commands will be available based on the kind of Interface and the block it's connected to.
-
-* `getEnergy()` 
-Returns the energy (in FE) the Interface has stored.
 
 ## Stargate Exclusive Commands
 
-* `disconnectStargate()` 
+* `disconnectStargate()`  
 If the Stargate is connected, the command disconnects it. If it isn't connected, the Stargate will be reset.
 
-* `getChevronsEngaged()` 
+* `getChevronsEngaged()`  
 Returns the number of chevrons that have been engaged.
 
-* `getOpenTime()` 
+* `getOpenTime()`  
 Returns the number of Ticks the Stargate has been active for, returns 0 if it's inactive.
 
-* `getStargateEnergy()` 
+* `getStargateEnergy()`  
 Returns the energy (in FE) the Stargate has stored.
 
-* `isStargateConnected()` 
+* `isStargateConnected()`  
 Returns true if the Stargate is currently connected, otherwise returns false.
 
 ### Universe / Pegasus / Tollan Stargate Commands
