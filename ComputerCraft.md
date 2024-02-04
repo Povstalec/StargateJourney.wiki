@@ -29,16 +29,16 @@ These are the functions every Interface has available at all times
 Different Interface types may have access to different functions. To make it easier to tell which Interface types can access a function, each function will be marked with corresponding Interfaces (B = Basic Interface, C = Crystal Interface, A = Advanced Crystal Interface).  
 For example, a function that can only be used by the Crystal Interface and Advanced Interface will be marked as [-CA], while a function that can be used by all 3 Interfaces will be marked as [BCA]
 
-* `getEnergy()` [BCA](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `getEnergy()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the energy stored within the Interface
 
-* `getEnergyTarget()` [BCA](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `getEnergyTarget()` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the current [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target)
 
-* `setEnergyTarget(long targetEnergy)` [BCA](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `setEnergyTarget(long targetEnergy)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target) to the amount specified by `targetEnergy` [BCA](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)
 
-* `addressToString(int[] address)` [BCA](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `addressToString(int[] address)` [[BCA]](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Converts the array specified by `address` to a form used elsewhere in the mod (e.g. -26-6-14-31-11-29-)
 
 ## Interface Functions (Connected to a Stargate)
