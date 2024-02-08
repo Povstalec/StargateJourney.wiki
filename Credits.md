@@ -12,6 +12,9 @@ Stargate Pedestal designs
 ### tehgreatdoge
 Code contributions
 
+### AngelaTheSephira
+Sandstone with Gold
+
 ## Other
 
 ### Carter Addon Pack
