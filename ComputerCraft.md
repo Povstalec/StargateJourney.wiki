@@ -67,6 +67,9 @@ Returns the number of Ticks the Stargate has been active for, returns 0 if it's 
 * `isStargateConnected()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns true if the Stargate is currently connected, otherwise returns false.
 
+* `isStargateDialingOut()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Returns true if the Stargate is currently dialing out, otherwise (if Stargate isn't connected or the connection is incoming) returns false.
+
 * `getRecentFeedback()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the most recent Stargate Feedback.  
 (NOTE: The Basic Interface will only return Stargate Feedback as an integer code, as opposed to the two Crystal Interfaces, which will return both the code and a text name of the Feedback)
