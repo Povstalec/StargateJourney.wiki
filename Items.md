@@ -1,17 +1,17 @@
-### Resources
+## Resources
 * Raw Naquadah
 * Pure Naquadah
 * Liquid Naquadah Bucket
 * Liquid Naquadah Bottle
 
-### Crafting Items
+## Crafting Items
 * Naquadah Alloy
 * Weapons Grade Naquadah
 * Naquadah Rod
 * Reaction Chamber
 * Plasma Converter
 
-### Tools and Armor
+## Tools and Armor
 * Naquadah Helmet
 * Naquadah Chestplate
 * Naquadah Leggings
@@ -27,7 +27,7 @@
 * Jaffa Leggings
 * Jaffa Boots
 
-### Functional Items
+## Functional Items
 * Staff Weapon
 * Personal Shield Emitter
 * PDA
@@ -35,7 +35,7 @@
 * Ring Remote
 * Zero Point Module
 
-### Crystals
+## Crystals
 * Large Control Crystal
 * Control Crystal
 * Advanced Control Crystal
