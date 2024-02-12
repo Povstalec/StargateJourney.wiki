@@ -36,7 +36,7 @@ Check out the cool stuff other people made
 
 ## Minecraft Content
 
-### Items
+### [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
 
 ### Blocks
 
