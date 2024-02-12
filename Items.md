@@ -1,4 +1,3 @@
-# Items
 ### Resources
 * Raw Naquadah
 * Pure Naquadah
@@ -46,21 +45,3 @@
 * Advanced Materialization Crystal
 * Communication Crystal
 * Advanced Communication Crystal
-
-# Blocks
-
-
-# Dimensions
-* Abydos
-* Chulak
-* Lantea
-
-# Biomes
-
-
-# Datapacks
-
-
-# [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
-
-# [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
