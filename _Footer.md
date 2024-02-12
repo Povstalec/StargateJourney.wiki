@@ -10,8 +10,4 @@
 
 * [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
 
-* [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
-
-* [Mechanics](https://github.com/Povstalec/StargateJourney/wiki/Mechanics)
-
 * [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
