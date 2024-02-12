@@ -38,7 +38,7 @@ Check out the cool stuff other people made
 
 * [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
 
-* Blocks
+* [Blocks](https://github.com/Povstalec/StargateJourney/wiki/Blocks)
 
 * Biomes
 
