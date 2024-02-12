@@ -50,6 +50,12 @@ Check out the cool stuff other people made
 
 ## Custom Content
 
+### [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
 
+### [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
+
+### [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
+
+### [Galaxies](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
 
 # [Credits with all the cool people who helped with this mod](https://github.com/Povstalec/StargateJourney/wiki/Credits)
