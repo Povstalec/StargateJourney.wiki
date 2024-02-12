@@ -34,6 +34,22 @@ Check out the cool stuff other people made
 
 # [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
 
-## Items
+## Minecraft Content
+
+### Items
+
+### Blocks
+
+### Biomes
+
+### Dimensions
+
+### [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
+
+### [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
+
+## Custom Content
+
+
 
 # [Credits with all the cool people who helped with this mod](https://github.com/Povstalec/StargateJourney/wiki/Credits)
