@@ -32,6 +32,8 @@ Check out the cool stuff other people made
 
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
 
-# [List of Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
+# [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
+
+## Items
 
 # [Credits with all the cool people who helped with this mod](https://github.com/Povstalec/StargateJourney/wiki/Credits)
