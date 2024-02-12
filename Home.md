@@ -16,7 +16,7 @@ Stargate Journey is compatible with multiple other mods:
 Stargate Journey is also a part of the [All The Mods 9](https://www.curseforge.com/minecraft/modpacks/all-the-mods-9) modpack. Its mechanics there are slightly different to just playing plain Stargate Journey, so you can read up on the differences here: [Stargate Journey in All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
 
 # I'm new the mod
-If you are new to the mod, it is highly recommended you check out the [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started) page, the [Mechanics](https://github.com/Povstalec/StargateJourney/wiki/Mechanics) page, which explains new mechanics added by the mod and also the [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides) page.
+If you are new to the mod, it is highly recommended you check out the [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started) page, the [Custom content](https://github.com/Povstalec/StargateJourney/wiki/Home/custom-content) section, which explains the custom content added by the mod and also the [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides) page.
 
 # I have a question about the mod
 Visit [Frequently Asked Questions (FAQ)](https://github.com/Povstalec/StargateJourney/wiki/Frequently-Asked-Questions-(FAQ)) and if your question is not answered there, feel free to go and ask on the [Discord Server](https://discord.gg/VDSqzdBqRd).
