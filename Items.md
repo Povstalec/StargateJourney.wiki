@@ -28,6 +28,7 @@
 * Jaffa Boots
 
 ## Functional Items
+* Vial
 * Staff Weapon
 * Personal Shield Emitter
 * PDA
