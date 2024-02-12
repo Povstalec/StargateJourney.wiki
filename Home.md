@@ -32,7 +32,7 @@ Check out the cool stuff other people made
 
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
 
-# [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
+# Content
 
 ### Minecraft Content
 
