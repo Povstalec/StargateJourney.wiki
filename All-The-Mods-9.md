@@ -11,6 +11,9 @@ All The Mods 9 uses the [Common Stargates Datapack](https://www.curseforge.com/m
 Due to a bug making the Buried Stargate hard to find, Cartouches with the [Abydos](https://github.com/Povstalec/StargateJourney/wiki/Solar-System#abydos) Address would generate around the Overworld on older versions of ATM9:
 ![2023-10-07_17 16 39](https://github.com/Povstalec/StargateJourney/assets/64008165/651bdbd5-f51d-435c-b6a2-6c37f6d0bbd2)
 
+# Guide
+Stargate Journey progression in ATM9 is the same as normally, except with the slight difference that you can find a Stargate Pedestal by just randomly wandering around for long enough. You can still find the Buried Stargate through a map you get as a final trade from the Archeologist Villager, but you now have more options.
+
 # Bugs
 * On older versions of ATM9, the Map that leads to the Buried Stargate could instead lead to one of the many Stargate Pedestals that [Common Stargates Datapack](https://www.curseforge.com/minecraft/texture-packs/common-stargates) generates. Due to that, it could prove difficult to find the Buried Stargate with the [Abydos](https://github.com/Povstalec/StargateJourney/wiki/Solar-System#abydos) Address, so as a temporary solition, The Datapack would start generating Cartouches around the Overworld. On newer versions however, this bug is fixed and as of the time of writing this section, the only Cartouche that generates in the Overworld is the one above the Buried Stargate.
 > Note that it is still possible to have Cartouches generated around the world, since it's now a Datapack listed among additional files of the [Common Stargates Datapack](https://www.curseforge.com/minecraft/texture-packs/common-stargates).
