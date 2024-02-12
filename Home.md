@@ -34,28 +34,28 @@ Check out the cool stuff other people made
 
 # [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
 
-## Minecraft Content
+### Minecraft Content
 
-### [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
+* [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
 
-### Blocks
+* Blocks
 
-### Biomes
+* Biomes
 
-### Dimensions
+* Dimensions
 
-### [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
+* [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
 
-### [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
+* [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
 
-## Custom Content
+### Custom Content
 
-### [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
+* [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
 
-### [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
+* [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
 
-### [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
+* [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
 
-### [Galaxies](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
+* [Galaxies](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
 
 # [Credits with all the cool people who helped with this mod](https://github.com/Povstalec/StargateJourney/wiki/Credits)
