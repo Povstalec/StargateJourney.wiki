@@ -48,6 +48,8 @@ Check out the cool stuff other people made
 
 * [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
 
+* Config Options
+
 ### Custom Content
 
 * [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
