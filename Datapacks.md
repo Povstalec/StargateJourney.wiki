@@ -25,8 +25,8 @@ Please note that Datapacks alone CAN'T load textures. If at any point you are ad
 ## Guides
 
 * [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-points-of-origin-poo)
-* [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbol_sets)
-* [Adding custom Symbol Sets](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbols)
+* [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Datapacks#creating-custom-symbols)
+* [Adding custom Symbol Sets](https://github.com/Povstalec/StargateJourney/wiki/Datapacks#creating-custom-symbol-sets)
 * [Adding a Dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#adding-a-dimension-to-stargate-network)
   * [Making Stargate Pedestals generate inside a Dimension](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#making-stargate-pedestals-generate-inside-a-dimension)
   * [Creating a custom Solar System for your Dimension(s)](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-a-custom-solar-system-for-your-dimensions)
