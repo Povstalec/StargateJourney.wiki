@@ -8,7 +8,7 @@ Stargate Journey is a Stargate Mod for Minecraft with many additions, such as a 
 
 ### Compatibilities
 Stargate Journey is compatible with multiple other mods:
-- [CC:Tweaked](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked) can be used to [control the Stargates](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft)
+- [CC:Tweaked](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked) can be used to [control the Stargates](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft) with [Interfaces](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#interfaces)
 - [Stellar View](https://www.curseforge.com/minecraft/mc-mods/stellarview) can be used to enhance your experience of different planetary night skies
 - [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra)'s two default Solar Systems are also considered [Solar Systems within Stargate Journey](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
 
