@@ -40,7 +40,7 @@ The Stargate structure can only generate in new chunks. By default, Stargate str
 
 Normall you would fix it by just deleting the current Common Stargates datapack and dragging a new one in your datapack folder, but since some modpacks (like ATM9) handle datapacks through kubejs, which isn't something I'm specificaly familiar with, here's a copy-paste version of what tehgreatdoge who knows how to use it came up with:
 
-===============================================================================================================
+================================================================
 - This tutorial assumes that you have 0 knowledge about how KubeJS works.
 - To get started, open your Minecraft instance’s folder. Then go to ./kubejs/data. If you see a folder labeled sgjourney, this is (probably) the right tutorial for you.
 
@@ -50,6 +50,6 @@ If your file structure doesn’t exactly match, please open a post in #bugs-and-
 Now that we have verified that the folders match, go ahead and delete the sgjourney folder.
 
 - Now, download the latest version of common stargates for your Minecraft version and open it. Inside, there should be a data folder. Copy the common_stargates and sgjourney folder from it and paste it into the ./kubejs/data folder. You did it! If this doesn’t work, please create a post in #bugs-and-suggestions with the previously mentioned info
-===============================================================================================================
+================================================================
 
 In case this doesn't work, you can join the [Discord Server](https://discord.gg/VDSqzdBqRd) and try discussing it there with tehgreatedoge directly
