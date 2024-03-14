@@ -34,3 +34,21 @@ If you're on version 0.6.0 and above (without access to commands)
 The Stargate structure can only generate in new chunks. By default, Stargate structures generate in an area centered around the X=0, Z=0 coordinates and the maximum allowed offset from that center position is 64 chunks. If you've already explored the world prior to adding Stargate Journey, you will need to offset the area in which Stargate structure can generate. To do this:
 1. Go to the Common Config and under the Stargate Network Config change stargate_generation_center_x_chunk_offset or stargate_generation_center_z_chunk_offset to some number of chunks further away, which you haven't generated yet
 > Note however, that the Archeologist Villager has a maximum range in which it can generate maps to the Stargate. If it's too far away from a Stargate structure, no map trade will be available, so ideally, try to have this Villager be in the center of the area. This is no longer a problem in 0.6.9+
+
+# I updated my ATM9 modpack and Stargate Journey is causing Datapack related crashes
+
+Normall you would fix it by just deleting the current datapack and dragging a new one in your datapack folder, but since ATM9 handles datapacks through kubejs, which isn't something I'm specificaly familiar with, here's a copy-paste version of what tehgreatdoge who knows how to use it came up with:
+
+===============================================================================================================
+- This tutorial assumes that you have 0 knowledge about how KubeJS works.
+- To get started, open your Minecraft instance’s folder. Then go to ./kubejs/data. If you see a folder labeled sgjourney, this is (probably) the right tutorial for you.
+
+- If you are using ATM9 you can go ahead and skip this next step.
+- Now that you have the folder, you will need to verify that there aren’t any other important changes made by the modpack. To do so, compare your file structure against the attached image. While this won’t 100% guarantee that everything will be alright, it should help prevent any issues.  
+If your file structure doesn’t exactly match, please open a post in #bugs-and-suggestions with the following info: Modpack and modpack version, sgjourney version, common stargates version.  
+Now that we have verified that the folders match, go ahead and delete the sgjourney folder.
+
+- Now, download the latest version of common stargates for your Minecraft version and open it. Inside, there should be a data folder. Copy the common_stargates and sgjourney folder from it and paste it into the ./kubejs/data folder. You did it! If this doesn’t work, please create a post in #bugs-and-suggestions with the previously mentioned info
+===============================================================================================================
+
+In case this doesn't work, you can join the [Discord Server](https://discord.gg/VDSqzdBqRd) and try discussing it there with tehgreatedoge directly
