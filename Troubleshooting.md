@@ -38,7 +38,7 @@ The Stargate structure can only generate in new chunks. By default, Stargate str
 
 # I updated my modpack and Stargate Journey is causing Datapack related crashes
 
-Normall you would fix it by just deleting the current datapack and dragging a new one in your datapack folder, but since ATM9 handles datapacks through kubejs, which isn't something I'm specificaly familiar with, here's a copy-paste version of what tehgreatdoge who knows how to use it came up with:
+Normall you would fix it by just deleting the current datapack and dragging a new one in your datapack folder, but since some modpacks (like ATM9) handle datapacks through kubejs, which isn't something I'm specificaly familiar with, here's a copy-paste version of what tehgreatdoge who knows how to use it came up with:
 
 ===============================================================================================================
 - This tutorial assumes that you have 0 knowledge about how KubeJS works.
