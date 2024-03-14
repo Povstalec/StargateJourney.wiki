@@ -3,6 +3,7 @@
 * [Stargate is not dialing/not disconnecting/causing any kind of trouble](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#stargate-is-not-dialingnot-disconnectingcausing-any-kind-of-trouble)
 * [Addresses are randomized after updating my world's sgjourney to 0.6.6 even though they weren't before](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#addresses-are-randomized-after-updating-my-worlds-sgjourney-to-066-even-though-they-werent-before)
 * [I added the mod to an existing world and the Stargate isn't generating](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting#i-added-the-mod-to-an-existing-world-and-the-stargate-isnt-generating)
+* [I updated my modpack and Stargate Journey is causing Datapack related crashes](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting/#i-updated-my-modpack-and-stargate-journey-is-causing-datapack-related-crashes)
 
 # Stargate is not dialing/not disconnecting/causing any kind of trouble
 If you're on version below 0.6.0
@@ -35,7 +36,7 @@ The Stargate structure can only generate in new chunks. By default, Stargate str
 1. Go to the Common Config and under the Stargate Network Config change stargate_generation_center_x_chunk_offset or stargate_generation_center_z_chunk_offset to some number of chunks further away, which you haven't generated yet
 > Note however, that the Archeologist Villager has a maximum range in which it can generate maps to the Stargate. If it's too far away from a Stargate structure, no map trade will be available, so ideally, try to have this Villager be in the center of the area. This is no longer a problem in 0.6.9+
 
-# I updated my ATM9 modpack and Stargate Journey is causing Datapack related crashes
+# I updated my modpack and Stargate Journey is causing Datapack related crashes
 
 Normall you would fix it by just deleting the current datapack and dragging a new one in your datapack folder, but since ATM9 handles datapacks through kubejs, which isn't something I'm specificaly familiar with, here's a copy-paste version of what tehgreatdoge who knows how to use it came up with:
 
