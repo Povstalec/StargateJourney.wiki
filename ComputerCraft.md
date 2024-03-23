@@ -33,10 +33,10 @@ For example, a function that can only be used by the Crystal Interface and Advan
 Returns the energy stored within the Interface
 
 * `getEnergyTarget()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Returns the current [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target)
+Returns the current [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/#energy-target)
 
 * `setEnergyTarget(long targetEnergy)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/_edit#energy-target) to the amount specified by `targetEnergy`
+Sets the [Energy Target](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft/#energy-target) to the amount specified by `targetEnergy`
 
 * `addressToString(int[] address)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Converts the array specified by `address` to a form used elsewhere in the mod (e.g. -26-6-14-31-11-29-).
