@@ -130,11 +130,8 @@ Opens the chevron if it can be opened (can't be opened if it's already opened or
 * `closeChevron()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Closes the chevron if it can be closed (can't be closed if it's not open).
 
-* `encodeChevron()` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+* `encodeChevron()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Encodes current symbol if the chevron is open without closing the chevron (Primary chevron can't be encoded).
-
-* `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Directly encodes the symbol specified by `symbol`.
 
 
 
