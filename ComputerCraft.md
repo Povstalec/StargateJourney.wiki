@@ -137,9 +137,6 @@ Encodes current symbol if the chevron is open without closing the chevron (Prima
 
 ## Connected to a Pegasus Stargate
 
-* `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Directly encodes the symbol specified by `symbol`.
-
 * `dynamicSymbols(boolean useDynamicSymbols)` [**[--A]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Either enables or disables the ability of the Pegasus Stargate to use symbols dynamically based on where they are placed, or always keep the same symbols.
 
