@@ -70,9 +70,15 @@ Returns true if the Stargate is currently connected, otherwise returns false.
 * `isStargateDialingOut()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns true if the Stargate is currently dialing out, otherwise (if Stargate isn't connected or the connection is incoming) returns false.
 
+* `isWormholeOpen()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Returns true if the wormhole has formed.
+
 * `getRecentFeedback()` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Returns the most recent Stargate Feedback.  
 (NOTE: The Basic Interface will only return Stargate Feedback as an integer code, as opposed to the two Crystal Interfaces, which will return both the code and a text name of the Feedback)
+
+* `sendStargateMessage(String message)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
+Sends a `message` which can be received by the stargate_message_received event. Returns true if message was sent, false if not.
 
 * `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Directly encodes the symbol specified by `symbol`.
