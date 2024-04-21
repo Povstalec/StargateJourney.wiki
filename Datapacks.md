@@ -49,56 +49,18 @@ Please note that Datapacks alone CAN'T load textures. If at any point you are ad
 
 ## Creating custom Symbol Sets
 1. Create a new folder called **symbol_sets** in `/data/<namespace>/sgjourney`
-2. Create a new .json file with the name of your Symbols (e.g. **milky_way.json**)
+2. Create a new .json file with the name of your Symbols (e.g. **galaxy_milky_way.json**)
 3. The contents of your .json file should look like this:
 ```
 {
-	"name": "symbol_set.sgjourney.milky_way",
-	"textures":
-	[
-		"sgjourney:milky_way/crater.png",
-		"sgjourney:milky_way/virgo.png",
-		"sgjourney:milky_way/bootes.png",
-		"sgjourney:milky_way/centaurus.png",
-		"sgjourney:milky_way/libra.png",
-		"sgjourney:milky_way/serpens_caput.png",
-		"sgjourney:milky_way/norma.png",
-		"sgjourney:milky_way/scorpio.png",
-		"sgjourney:milky_way/cra.png",
-		"sgjourney:milky_way/scutum.png",
-		"sgjourney:milky_way/sagittarius.png",
-		"sgjourney:milky_way/aquila.png",
-		"sgjourney:milky_way/mic.png",
-		"sgjourney:milky_way/capricorn.png",
-		"sgjourney:milky_way/pisces_austrinus.png",
-		"sgjourney:milky_way/equuleus.png",
-		"sgjourney:milky_way/aquarius.png",
-		"sgjourney:milky_way/pegasus.png",
-		"sgjourney:milky_way/sculptor.png",
-		"sgjourney:milky_way/pisces.png",
-		"sgjourney:milky_way/andromeda.png",
-		"sgjourney:milky_way/triangulum.png",
-		"sgjourney:milky_way/aries.png",
-		"sgjourney:milky_way/perseus.png",
-		"sgjourney:milky_way/cetus.png",
-		"sgjourney:milky_way/taurus.png",
-		"sgjourney:milky_way/auriga.png",
-		"sgjourney:milky_way/eridanus.png",
-		"sgjourney:milky_way/orion.png",
-		"sgjourney:milky_way/canis_minor.png",
-		"sgjourney:milky_way/monoceros.png",
-		"sgjourney:milky_way/gemini.png",
-		"sgjourney:milky_way/hydra.png",
-		"sgjourney:milky_way/lynx.png",
-		"sgjourney:milky_way/cancer.png",
-		"sgjourney:milky_way/sextans.png",
-		"sgjourney:milky_way/leo_minor.png",
-		"sgjourney:milky_way/leo.png"
-	]
+	"name": "symbol_set.sgjourney.galaxy_milky_way",
+	"texture": "sgjourney:milky_way/galaxy_milky_way.png",
+	"size": 38
 }
 ```
 * `name` is the common name for the Symbol Set. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
-* `textures` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
+* `texture` refers to the texture path of the file with all of your symbols. By default, the texture path starts in `assets/<namespace>/textures/symbols`. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path. 
+* `size` refers to the total number of symbols in this Symbol Set
 
 ## Creating custom Symbols
 1. Create a new folder called **symbols** in `/data/<namespace>/sgjourney`
@@ -107,53 +69,15 @@ Please note that Datapacks alone CAN'T load textures. If at any point you are ad
 ```
 {
 	"name": "symbols.sgjourney.tauri",
-	"symbol_set": "sgjourney:milky_way",
-	"textures":
-	[
-		"sgjourney:milky_way/tauri/crater.png",
-		"sgjourney:milky_way/tauri/virgo.png",
-		"sgjourney:milky_way/tauri/bootes.png",
-		"sgjourney:milky_way/tauri/centaurus.png",
-		"sgjourney:milky_way/tauri/libra.png",
-		"sgjourney:milky_way/tauri/serpens_caput.png",
-		"sgjourney:milky_way/tauri/norma.png",
-		"sgjourney:milky_way/tauri/scorpio.png",
-		"sgjourney:milky_way/tauri/cra.png",
-		"sgjourney:milky_way/tauri/scutum.png",
-		"sgjourney:milky_way/tauri/sagittarius.png",
-		"sgjourney:milky_way/tauri/aquila.png",
-		"sgjourney:milky_way/tauri/mic.png",
-		"sgjourney:milky_way/tauri/capricorn.png",
-		"sgjourney:milky_way/tauri/pisces_austrinus.png",
-		"sgjourney:milky_way/tauri/equuleus.png",
-		"sgjourney:milky_way/tauri/aquarius.png",
-		"sgjourney:milky_way/tauri/pegasus.png",
-		"sgjourney:milky_way/tauri/sculptor.png",
-		"sgjourney:milky_way/tauri/pisces.png",
-		"sgjourney:milky_way/tauri/andromeda.png",
-		"sgjourney:milky_way/tauri/triangulum.png",
-		"sgjourney:milky_way/tauri/aries.png",
-		"sgjourney:milky_way/tauri/perseus.png",
-		"sgjourney:milky_way/tauri/cetus.png",
-		"sgjourney:milky_way/tauri/taurus.png",
-		"sgjourney:milky_way/tauri/auriga.png",
-		"sgjourney:milky_way/tauri/eridanus.png",
-		"sgjourney:milky_way/tauri/orion.png",
-		"sgjourney:milky_way/tauri/canis_minor.png",
-		"sgjourney:milky_way/tauri/monoceros.png",
-		"sgjourney:milky_way/tauri/gemini.png",
-		"sgjourney:milky_way/tauri/hydra.png",
-		"sgjourney:milky_way/tauri/lynx.png",
-		"sgjourney:milky_way/tauri/cancer.png",
-		"sgjourney:milky_way/tauri/sextans.png",
-		"sgjourney:milky_way/tauri/leo_minor.png",
-		"sgjourney:milky_way/tauri/leo.png"
-	]
+	"symbol_set": "sgjourney:galaxy_milky_way",
+	"texture": "sgjourney:milky_way/tauri.png",
+	"size": 38
 }
 ```
 * `name` is the common name for the Symbols. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
-* `textures` refers to the set of symbols these symbols belong to. The symbol set is usually the same for all symbols within a galaxy.
-* `textures` is a list of paths referring to the texture of each symbol. By default, the texture path starts in `assets/<namespace>/textures/symbols/`. If there are fewer Symbols than there are Symbols on the Stargate, they will appear as a checkerboard texture on the Stargate. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
+* `symbol_set` refers to the set of symbols these symbols belong to. The symbol set is usually the same for all symbols within a galaxy.
+* `texture` refers to the texture path of the file with all of your symbols. By default, the texture path starts in `assets/<namespace>/textures/symbols`. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path. 
+* `size` refers to the total number of symbols in this Symbol Set
 
 ## Adding a Dimension to Stargate Network
 Stargate Network will automatically add any dimension to a randomly generated Solar System, so there is no need to go out of your way to create a new Solar System for each dimension you wish to play with. However, these dimensions won't have Stargates generated inside them and thus, you will need to bring your own Stargate with you.
@@ -192,7 +116,13 @@ The structure inside each of the files should look like this:
 	"symbols": "sgjourney:terra",
 	"symbol_prefix": 1,
 	"extragalactic_address": {"address": [1, 35, 4, 31, 15, 30, 32], "randomizable": true},
+	"addresses":
+	[
+		{"galaxy": "sgjourney:milky_way", "address": {"address": [27, 25, 4, 35, 10, 28], "randomizable": true}}
+	],
+
 	"point_of_origin": "sgjourney:terra",
+
 	"dimensions":
 	[
 		"minecraft:overworld",
@@ -217,6 +147,7 @@ The structure inside each of the files should look like this:
 * `symbol_prefix` is the first Symbol used when generating an Extragalactic Address in the case that the config is set to generating randomized Addresses. A Prefix Symbol is usually same for the entire Galaxy. (Milky Way Prefix = 1, Pegasus Prefix = 18)
 * `randomizable` controls whether or not the Extragalactic Address of this Solar System can be randomized in the case that the config is set to generating randomized Addresses.
 * `extragalactic_address` is an array consisting of 7 numbers with the lowest allowed value being 1. It represents the Solar System's 8-chevron Address.
+* `addresses` is a list of Addresses of the Solar System in each listed Galaxy. Each Address is created with a pair consisting of `galaxy`, which holds the registry name of the Galaxy and `address`, which is itself a pair consisting of `address` (an array consisting of 6 numbers, with the lowest allowed value being 1) and * `randomizable`, which controls whether or not the Address of this Solar System can be randomized in the case that the config is set to generating randomized Addresses..
 * `point_of_origin` refers to the Point of Origin of the Solar System.
 * `dimensions` is a list of Dimensions in the Solar System. These Dimensions will all share one address.
 
@@ -228,41 +159,9 @@ The structure inside each of the files should look like this:
 {
 	"name": "galaxy.sgjourney.milky_way",
 	"type": "sgjourney:medium_galaxy",
-	"default_symbols": "sgjourney:milky_way",
-	"solar_systems":
-	[
-		{
-			"solar_system": "sgjourney:terra",
-			"address": {"address": [27, 25, 4, 35, 10, 28], "randomizable": true}
-		},
-		{
-			"solar_system": "sgjourney:abydos",
-			"address": {"address": [26, 6, 14, 31, 11, 29], "randomizable": true}
-		},
-		{
-			"solar_system": "sgjourney:chulak",
-			"address": {"address": [8, 1, 22, 14, 36, 19], "randomizable": true}
-		},
-		{
-			"solar_system": "sgjourney:cavum_tenebrae",
-			"address": {"address": [18, 7, 3, 36, 25, 15], "randomizable": true}
-		},
-		{
-			"solar_system": "sgjourney:nether",
-			"address": {"address": [27, 23, 4, 34, 12, 28], "randomizable": true}
-		},
-		{
-			"solar_system": "sgjourney:end",
-			"address": {"address": [13, 24, 2, 19, 3, 30], "randomizable": true}
-		},
-		{
-			"solar_system": "sgjourney:proxima_centauri",
-			"address": {"address": [26, 20, 4, 36, 9, 27], "randomizable": true}
-		}
-	]
+	"default_symbols": "sgjourney:galaxy_milky_way"
 }
 ```
 * `name` is the name of the Galaxy. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
 * `type` currently specifies the [size of the Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Galaxy#galaxy-size).
 * `default_symbols` refers to the Symbols which are used by randomly generated Solar Systems inside this galaxy.
-* `solar_systems` is a list of Solar Systems you wish to include in the Galaxy. Each Solar System is created with a pair consisting of `solar_system`, which holds the registry name of the system and `address`, which is itself a pair consisting of `address` (an array consisting of 6 numbers, with the lowest allowed value being 1) and * `randomizable`, which controls whether or not the Address of this Solar System can be randomized in the case that the config is set to generating randomized Addresses..
