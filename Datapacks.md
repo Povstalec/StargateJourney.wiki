@@ -34,18 +34,21 @@ Please note that Datapacks alone CAN'T load textures. If at any point you are ad
 
 ## Creating custom Points of Origin (PoO)
 1. Create a new folder called **point_of_origin** in `/data/<namespace>/sgjourney`
-2. Create a new .json file with the name of your PoO (e.g. **terra.json**)
+2. Create a new .json file with the name of your PoO (e.g. **giza.json**)
 3. The contents of your .json file should look like this:
 ```
 {
-	"name": "point_of_origin.sgjourney.abydos",
-	"texture": "sgjourney:milky_way/points_of_origin/abydos.png",
-	"generates_randomly": false
+	"name": "point_of_origin.sgjourney.giza",
+	"texture": "sgjourney:milky_way/points_of_origin/giza.png",
+	"generated_galaxies":
+	[
+		"sgjourney:milky_way"
+	]
 }
 ```
 * `name` is the name of the Point of Origin. The name is translatable, so add it to whichever languages you want your Datapack to support file inside the assets folder.
 * `texture` refers to the texture path. By default, the texture path starts in `assets/<namespace>/textures/symbols`. The <namespace> will be replaced by the replaced with whatever namespace (the part before : ) your datapack is using, in this case it's *sgjourney* and the second part (after : ) will be appended to the end of the default texture path.
-* `generates_randomly` if set to `true`, any randomly generated Planet/Stargate has a chance of having this Point of Origin.
+* `generated_galaxies` is a list of galaxies this Point of Origin can generate in randomly. For example, if a new Stargate is placed in the Overworld, which is in the Milky Way, the above mentioned Giza Point of Origin may generate on the Stargate.
 
 ## Creating custom Symbol Sets
 1. Create a new folder called **symbol_sets** in `/data/<namespace>/sgjourney`
