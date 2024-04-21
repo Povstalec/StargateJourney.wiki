@@ -78,7 +78,7 @@ Returns the most recent Stargate Feedback.
 (NOTE: The Basic Interface will only return Stargate Feedback as an integer code, as opposed to the two Crystal Interfaces, which will return both the code and a text name of the Feedback)
 
 * `sendStargateMessage(String message)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Sends a `message` which can be received by the stargate_message_received event. Returns true if message was sent, false if not.
+Sends a `message` through the current Stargate Connection, which can be received by the stargate_message_received event. Returns true if message was sent, false if not. Basic and Crystal Interfaces can only send messages after the wormhole has fully formed, Advanced Crystal Interfaces can send messages as soon as a connection with another gate is established.
 
 * `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Directly encodes the symbol specified by `symbol`.
@@ -193,3 +193,7 @@ Will set the point of origin the Pegasus Stargate uses to those specified by `po
 > Fired whenever a Stargate resets
 1. `Feedback Code` - `Int` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended
 2. `Feedback Message` - `String` value of the [Feedback Code](https://github.com/Povstalec/StargateJourney/wiki/Stargate#feedback-codes) with the details of how the Connection was ended (Only returned by Crystal Interface and Advanced Crystal Interface)
+
+### `stargate_message_received` Message
+> Fired whenever a Stargate receives a message sent by the sendStargateMessage() function
+1. `Message` - `String` message that was sent from another interface connected to a Stargate on the other end of the connection.
