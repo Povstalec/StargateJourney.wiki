@@ -78,7 +78,7 @@ Returns the most recent Stargate Feedback.
 (NOTE: The Basic Interface will only return Stargate Feedback as an integer code, as opposed to the two Crystal Interfaces, which will return both the code and a text name of the Feedback)
 
 * `sendStargateMessage(String message)` [**[BCA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
-Sends a `message` through the current Stargate Connection, which can be received by the stargate_message_received event. Returns true if message was sent, false if not. Basic and Crystal Interfaces can only send messages after the wormhole has fully formed, Advanced Crystal Interfaces can send messages as soon as a connection with another gate is established.
+Sends a `message` through the current Stargate Connection, which can be received by the [stargate_message_received event](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#stargate_message_received-message). Returns true if message was sent, false if not. Basic and Crystal Interfaces can only send messages after the wormhole has fully formed, Advanced Crystal Interfaces can send messages as soon as a connection with another gate is established.
 
 * `engageSymbol(int symbol)` [**[-CA]**](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#type-availability)  
 Directly encodes the symbol specified by `symbol`.
