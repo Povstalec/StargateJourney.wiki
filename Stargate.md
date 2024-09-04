@@ -8,7 +8,7 @@ Stargates use Addresses to dial other Stargates. These Addresses are formed by S
 Regular Symbols are Symbols numbered 1, 2, 3,... which actually form an Address. Different Solar Systems will generaly share regular Symbols if they're located in the same Galaxy. Even though different Galaxies may use different sets of Symbols, those Symbols still represent numbers starting from 1, 2, 3,... and as such, they will work the exact same way in different Galaxies.
 
 ### Point Of Origin
-The Point of Origin is a special kind of symbol with the number 0. Each Solar System usually has a unique Point Of Origin representing it.
+The Point of Origin is a special kind of symbol with the number 0. Each Solar System usually has a unique Point Of Origin representing it (Though they may look different, all of them share the number 0).
 
 ## Natural Generation
 Only one Stargate will generate per dimension by default(the only exception to this is Overworld, which will generate 2 Stargates in the form of a Buried Stargate and a Stargate Pedestal), however, this can be changed with the use of datapacks.
