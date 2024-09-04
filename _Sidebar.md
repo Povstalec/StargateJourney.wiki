@@ -17,5 +17,8 @@
 
 ## [Content](https://github.com/Povstalec/StargateJourney/wiki#content)
 * [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
+* [Blocks](https://github.com/Povstalec/StargateJourney/wiki/Blocks)
+* [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
+* [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
 
 ## [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
