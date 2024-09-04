@@ -20,7 +20,8 @@
 - [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#compatibilities-with-datapacks)  
 \- [Common Stargates](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#common-stargates)  
 
-- [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)  
+- [Modpacks](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#compatibilities-with-modpacks)  
+\- [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)  
 
 ## Content
 
