@@ -1,6 +1,6 @@
 ![sgjourney](https://user-images.githubusercontent.com/64008165/210117255-3be0139b-b899-403b-b6a1-53344f081ef0.png)
 
-Welcome to the Stargate Journey wiki!
+<span style="color: red">Welcome to the Stargate Journey wiki!</span>
 
 # Info
 Stargate Journey is a Stargate Mod for Minecraft with many additions, such as a [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network) system which aims to resemble the Stargate Network from the [Stargate franchize](https://en.wikipedia.org/wiki/Stargate) and Planets which you can explore.
