@@ -6,18 +6,6 @@ Welcome to the Stargate Journey wiki!
 Stargate Journey is a Stargate Mod for Minecraft with many additions, such as a [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network) system which aims to resemble the Stargate Network from the [Stargate franchize](https://en.wikipedia.org/wiki/Stargate) and Planets which you can explore.
 (Honestly, they are pretty empty now...)
 
-### Mod Compatibility
-Stargate Journey is compatible with multiple other mods:
-- [CC:Tweaked](https://www.curseforge.com/minecraft/mc-mods/cc-tweaked) can be used to [control the Stargates](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft) with [Interfaces](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft#interfaces)
-- [Stellar View](https://www.curseforge.com/minecraft/mc-mods/stellarview) can be used to enhance your experience of different planetary night skies
-- [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra)'s two default Solar Systems are also considered [Solar Systems within Stargate Journey](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
-
-### Datapack compatibility
-This mod allows you to change many of its aspects with the use of Datapacks, for instance adding new Galaxies or even custom Stargate variants. For more info, check out the [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Datapacks) page.
-
-### All The Mods 9
-Stargate Journey is also a part of the [All The Mods 9](https://www.curseforge.com/minecraft/modpacks/all-the-mods-9) modpack. Its mechanics there are slightly different to just playing plain Stargate Journey, so you can read up on the differences here: [Stargate Journey in All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
-
 # I'm new to the mod
 If you are new to the mod, it is highly recommended you check out the [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started) page, the [Custom content](https://github.com/Povstalec/StargateJourney/wiki#custom-content) section, which explains the custom content added by the mod and also the [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides) page.
 
