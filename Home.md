@@ -18,6 +18,6 @@ Check [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubl
 # [Community Creations](https://github.com/Povstalec/StargateJourney/wiki/Community-Creations)
 Check out the cool stuff other people made
 
-# [Credits with all the cool people who helped with this mod](https://github.com/Povstalec/StargateJourney/wiki/Credits)
+# [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
 
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
