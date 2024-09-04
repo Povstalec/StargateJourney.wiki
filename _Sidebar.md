@@ -28,9 +28,9 @@
 - [Modpacks](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#compatibilities-with-modpacks)  
 \- [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)  
 
-## Content
+## [Content](https://github.com/Povstalec/StargateJourney/wiki/Content)
 
-### Minecraft Content
+### [Minecraft Content](https://github.com/Povstalec/StargateJourney/wiki/Content#minecraft-content)
 * [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
 * [Blocks](https://github.com/Povstalec/StargateJourney/wiki/Blocks)
 * Biomes
@@ -39,7 +39,7 @@
 * [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
 * Config Options
 
-### Custom Content
+### [Custom Content](https://github.com/Povstalec/StargateJourney/wiki/Content#custom-content)
 * [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
 * [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
 * [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
