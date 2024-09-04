@@ -1,3 +1,5 @@
+Credits with all the cool people who helped with this mod:
+
 ## Contributors
 
 ### TakeruDavis
