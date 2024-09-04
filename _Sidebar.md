@@ -1,6 +1,6 @@
 # Stargate Journey Wiki
 
-## [Info](https://github.com/Povstalec/StargateJourney/wiki#info)
+## [Home/Info](https://github.com/Povstalec/StargateJourney/wiki#info)
 
 ## [Getting Started](https://github.com/Povstalec/StargateJourney/wiki/Getting-Started)
 
@@ -11,5 +11,11 @@
 ## [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting)
 
 ## [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
+
+## Compatibilities
+* [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
+
+## [Content](https://github.com/Povstalec/StargateJourney/wiki#content)
+* [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
 
 ## [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
