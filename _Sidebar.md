@@ -10,10 +10,17 @@
 
 ## [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
 
-## [Compatibilities](https://github.com/Povstalec/StargateJourney/wiki#compatibilities)
-* [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Datapacks)
-* [ComputerCraft](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft)
-* [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
+## [Compatibilities](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities)
+
+- [Mods](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#compatibilities-with-other-mods)   
+\- [ComputerCraft](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft)
+\- [Stellar View](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#stellar-view)
+\- [Ad Astra](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#ad-astra)
+
+- [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#compatibilities-with-datapacks)
+\- [Common Stargates](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities#common-stargates)
+
+- [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
 
 ## Content
 
