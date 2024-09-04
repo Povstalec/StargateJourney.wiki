@@ -1,15 +1,5 @@
-# Gameplay:
 * [Finding the Stargate](https://github.com/Povstalec/StargateJourney/wiki/Guides#finding-the-stargate)
 * [Dialing](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing)
-
-# Datapacks Guides:
-* [Adding a custom Point of Origin](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-points-of-origin-poo)
-* [Adding custom Symbols](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbol_sets)
-* [Adding custom Symbol Sets](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-custom-symbols)
-* [Adding a Dimension to the Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#adding-a-dimension-to-stargate-network)
-  * [Making Stargate Pedestals generate inside a Dimension](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#making-stargate-pedestals-generate-inside-a-dimension)
-  * [Creating a custom Solar System for your Dimension(s)](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-a-custom-solar-system-for-your-dimensions)
-  * [Creating a custom Galaxy](https://github.com/Povstalec/StargateJourney/wiki/Datapacks/#creating-a-custom-galaxy)
 
 ## Finding the Stargate
 * If you're playing Creative mode, you can simply use the `/locate structure #sgjourney:has_stargate` command to find the nearest structure which has a Stargate (#sgjourney:stargate_pedestal if you want to finda Stargate Pedestal and #sgjourney:buried_stargate if you want to find a Buried Stargate).
