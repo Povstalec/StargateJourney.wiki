@@ -15,10 +15,18 @@
 ## Compatibilities
 * [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
 
-## [Content](https://github.com/Povstalec/StargateJourney/wiki#content)
+## Content
+
+### Minecraft Content
 * [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
 * [Blocks](https://github.com/Povstalec/StargateJourney/wiki/Blocks)
 * [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
 * [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
+
+### Custom Content
+* [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
+* [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
+* [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
+* [Galaxies](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
 
 ## [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
