@@ -23,5 +23,6 @@ The Common Stargates Datapack changes Stargate structure worldgeneration and ins
 
 # Compatibilities with Modpacks
 
-* All The Mods 9
+- All The Mods 9
+
 Stargate Journey is also a part of the [All The Mods 9](https://www.curseforge.com/minecraft/modpacks/all-the-mods-9) modpack. Its mechanics there are slightly different to just playing plain Stargate Journey, so you can read up on the differences here: [Stargate Journey in All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
