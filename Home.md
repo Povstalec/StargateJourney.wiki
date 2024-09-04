@@ -18,34 +18,6 @@ Check [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubl
 # [Community Creations](https://github.com/Povstalec/StargateJourney/wiki/Community-Creations)
 Check out the cool stuff other people made
 
-# Content
-
-### Minecraft Content
-
-* [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
-
-* [Blocks](https://github.com/Povstalec/StargateJourney/wiki/Blocks)
-
-* Biomes
-
-* Dimensions
-
-* [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
-
-* [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
-
-* Config Options
-
-### Custom Content
-
-* [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
-
-* [Stargate Network](https://github.com/Povstalec/StargateJourney/wiki/Stargate-Network)
-
-* [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
-
-* [Galaxies](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
-
 # [Credits with all the cool people who helped with this mod](https://github.com/Povstalec/StargateJourney/wiki/Credits)
 
 # [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
