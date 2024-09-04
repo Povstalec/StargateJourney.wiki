@@ -10,7 +10,7 @@
 
 ## [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
 
-## Compatibilities
+## [Compatibilities](https://github.com/Povstalec/StargateJourney/wiki#compatibilities)
 * [Datapacks](https://github.com/Povstalec/StargateJourney/wiki/Datapacks)
 * [ComputerCraft](https://github.com/Povstalec/StargateJourney/wiki/ComputerCraft)
 * [All The Mods 9](https://github.com/Povstalec/StargateJourney/wiki/All-The-Mods-9)
