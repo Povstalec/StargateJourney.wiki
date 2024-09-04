@@ -45,6 +45,8 @@
 * [Solar Systems](https://github.com/Povstalec/StargateJourney/wiki/Solar-System)
 * [Galaxies](https://github.com/Povstalec/StargateJourney/wiki/Galaxy)
 
+## [Community Creations](https://github.com/Povstalec/StargateJourney/wiki/Community-Creations)
+
 ## [Credits](https://github.com/Povstalec/StargateJourney/wiki/Credits)
 
 ## [Download Links](https://github.com/Povstalec/StargateJourney/wiki/Downloads)
