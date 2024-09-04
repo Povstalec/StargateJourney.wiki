@@ -9,6 +9,8 @@
 ## [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting)
 
 ## [Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides)
+- [Finding Stargate](https://github.com/Povstalec/StargateJourney/wiki/Guides#finding-the-stargate)
+- [Dialing Stargate](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing)
 
 ## [Compatibilities](https://github.com/Povstalec/StargateJourney/wiki/Compatibilities)
 
