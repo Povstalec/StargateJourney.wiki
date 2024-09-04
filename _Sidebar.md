@@ -20,8 +20,11 @@
 ### Minecraft Content
 * [Items](https://github.com/Povstalec/StargateJourney/wiki/Items)
 * [Blocks](https://github.com/Povstalec/StargateJourney/wiki/Blocks)
+* Biomes
+* Dimensions
 * [Commands](https://github.com/Povstalec/StargateJourney/wiki/Commands)
 * [Natural Generation](https://github.com/Povstalec/StargateJourney/wiki/Natural-Generation)
+* Config Options
 
 ### Custom Content
 * [Stargate](https://github.com/Povstalec/StargateJourney/wiki/Stargate)
