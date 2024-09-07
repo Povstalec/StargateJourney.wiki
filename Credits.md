@@ -30,3 +30,6 @@ Structure generation code
 
 ### SquidDev
 Fixing Interface code
+
+### kittycat2002
+Fixing CCTweaked table issue
