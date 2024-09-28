@@ -9,9 +9,9 @@
 ## [Troubleshooting](https://github.com/Povstalec/StargateJourney/wiki/Troubleshooting)
 
 ## Guides
-* [Gameplay Guides](https://github.com/Povstalec/StargateJourney/wiki/Guides#gameplay)  
-\- [Finding Stargate](https://github.com/Povstalec/StargateJourney/wiki/Guides#finding-the-stargate)  
-\- [Dialing Stargate](https://github.com/Povstalec/StargateJourney/wiki/Guides#dialing)  
+* [Gameplay Guides](https://github.com/Povstalec/StargateJourney/wiki/Gameplay-Guides)  
+\- [Finding Stargate](https://github.com/Povstalec/StargateJourney/wiki/Gameplay-Guides#finding-the-stargate)  
+\- [Dialing Stargate](https://github.com/Povstalec/StargateJourney/wiki/Gameplay-Guides#dialing)  
 
 * [Datapack Guides](https://github.com/Povstalec/StargateJourney/wiki/Datapacks)    
 
